@@ -1,0 +1,24 @@
+{
+  "searchable_fields": [
+    "Drug_Name",
+    "Main_Class",
+    "Subclass",
+    "Sub_Subclass",
+    "Pharmacological_Group",
+    "Mechanism_Category_Tags"
+  ],
+  "filter_dimensions": [
+    "Main_Class",
+    "Subclass",
+    "Pharmacological_Group",
+    "Mechanism_Category_Tags",
+    "Exam_Importance",
+    "Learning_Priority"
+  ],
+  "future_engines": [
+    "spaced_repetition",
+    "mcq_generator",
+    "clinical_case_learning",
+    "adaptive_memory_scoring"
+  ]
+}

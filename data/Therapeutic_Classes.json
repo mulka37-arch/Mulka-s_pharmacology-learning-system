@@ -1,0 +1,426 @@
+[
+  {
+    "Main_Class": "Antibacterial Drugs",
+    "Subclass": "Antimetabolites"
+  },
+  {
+    "Main_Class": "Antibacterial Drugs",
+    "Subclass": "Cell Wall Synthesis Inhibitors"
+  },
+  {
+    "Main_Class": "Antibacterial Drugs",
+    "Subclass": "Nucleic Acid Synthesis Inhibitors"
+  },
+  {
+    "Main_Class": "Antibacterial Drugs",
+    "Subclass": "Protein Synthesis Inhibitors"
+  },
+  {
+    "Main_Class": "Antibacterial Drugs",
+    "Subclass": "β Lactam Antibiotics"
+  },
+  {
+    "Main_Class": "Anticancer Drugs",
+    "Subclass": "Alkylating Agents"
+  },
+  {
+    "Main_Class": "Anticancer Drugs",
+    "Subclass": "Antimetabolites"
+  },
+  {
+    "Main_Class": "Anticancer Drugs",
+    "Subclass": "Antitumor Antibiotics"
+  },
+  {
+    "Main_Class": "Anticancer Drugs",
+    "Subclass": "Hormonal Anticancer Drugs"
+  },
+  {
+    "Main_Class": "Anticancer Drugs",
+    "Subclass": "Immunotherapy"
+  },
+  {
+    "Main_Class": "Anticancer Drugs",
+    "Subclass": "Monoclonal Antibodies"
+  },
+  {
+    "Main_Class": "Anticancer Drugs",
+    "Subclass": "Plant Products"
+  },
+  {
+    "Main_Class": "Anticancer Drugs",
+    "Subclass": "Platinum Compounds"
+  },
+  {
+    "Main_Class": "Anticancer Drugs",
+    "Subclass": "Targeted Anticancer Drugs"
+  },
+  {
+    "Main_Class": "Antifungal Drugs",
+    "Subclass": "Allylamine Antifungals"
+  },
+  {
+    "Main_Class": "Antifungal Drugs",
+    "Subclass": "Antimetabolite Antifungals"
+  },
+  {
+    "Main_Class": "Antifungal Drugs",
+    "Subclass": "Antimitotic Antifungals"
+  },
+  {
+    "Main_Class": "Antifungal Drugs",
+    "Subclass": "Azole Antifungals"
+  },
+  {
+    "Main_Class": "Antifungal Drugs",
+    "Subclass": "Echinocandins"
+  },
+  {
+    "Main_Class": "Antifungal Drugs",
+    "Subclass": "Systemic Antifungal Drugs"
+  },
+  {
+    "Main_Class": "Antifungal Drugs",
+    "Subclass": "Topical Antifungal Drugs"
+  },
+  {
+    "Main_Class": "Antiprotozoal Drugs",
+    "Subclass": "Anti Amoebic Drugs"
+  },
+  {
+    "Main_Class": "Antiprotozoal Drugs",
+    "Subclass": "Anti Protozoal Drugs"
+  },
+  {
+    "Main_Class": "Antiprotozoal Drugs",
+    "Subclass": "Antileishmanial Drugs"
+  },
+  {
+    "Main_Class": "Antiprotozoal Drugs",
+    "Subclass": "Antimalarial Drugs"
+  },
+  {
+    "Main_Class": "Antiviral Drugs",
+    "Subclass": "Anti Hepatitis Drugs"
+  },
+  {
+    "Main_Class": "Antiviral Drugs",
+    "Subclass": "Anti Influenza Drugs"
+  },
+  {
+    "Main_Class": "Antiviral Drugs",
+    "Subclass": "Antiherpes Virus Drugs"
+  },
+  {
+    "Main_Class": "Antiviral Drugs",
+    "Subclass": "Antiretroviral Drugs"
+  },
+  {
+    "Main_Class": "Antiviral Drugs",
+    "Subclass": "Broad Spectrum Antiviral Drugs"
+  },
+  {
+    "Main_Class": "Antiviral Drugs",
+    "Subclass": "Immunomodulatory Antiviral Drugs"
+  },
+  {
+    "Main_Class": "Autacoids and Related Drugs",
+    "Subclass": "5-HT Antagonists"
+  },
+  {
+    "Main_Class": "Autacoids and Related Drugs",
+    "Subclass": "Antirheumatoid Drugs"
+  },
+  {
+    "Main_Class": "Autacoids and Related Drugs",
+    "Subclass": "Drugs for Gout"
+  },
+  {
+    "Main_Class": "Autacoids and Related Drugs",
+    "Subclass": "Drugs for Migraine"
+  },
+  {
+    "Main_Class": "Autacoids and Related Drugs",
+    "Subclass": "H1 Antagonists"
+  },
+  {
+    "Main_Class": "Autacoids and Related Drugs",
+    "Subclass": "Histaminergic Agonists"
+  },
+  {
+    "Main_Class": "Autacoids and Related Drugs",
+    "Subclass": "NSAIDs"
+  },
+  {
+    "Main_Class": "Autacoids and Related Drugs",
+    "Subclass": "Prostaglandins"
+  },
+  {
+    "Main_Class": "Cardiovascular Drugs",
+    "Subclass": "Antianginal Drugs"
+  },
+  {
+    "Main_Class": "Cardiovascular Drugs",
+    "Subclass": "Antiarrhythmic Drugs"
+  },
+  {
+    "Main_Class": "Cardiovascular Drugs",
+    "Subclass": "Antihypertensive Drugs"
+  },
+  {
+    "Main_Class": "Cardiovascular Drugs",
+    "Subclass": "Drugs for Congestive Heart Failure"
+  },
+  {
+    "Main_Class": "Drugs Acting on Autonomic Nervous System",
+    "Subclass": "Adrenergic Drugs"
+  },
+  {
+    "Main_Class": "Drugs Acting on Autonomic Nervous System",
+    "Subclass": "Anticholinergic Drugs"
+  },
+  {
+    "Main_Class": "Drugs Acting on Autonomic Nervous System",
+    "Subclass": "Cholinergic Drugs"
+  },
+  {
+    "Main_Class": "Drugs Acting on Autonomic Nervous System",
+    "Subclass": "Ganglionic Stimulants"
+  },
+  {
+    "Main_Class": "Drugs Acting on Autonomic Nervous System",
+    "Subclass": "Topical Drugs for Glaucoma"
+  },
+  {
+    "Main_Class": "Drugs Acting on Autonomic Nervous System",
+    "Subclass": "α Adrenergic Blocking Drugs"
+  },
+  {
+    "Main_Class": "Drugs Acting on Autonomic Nervous System",
+    "Subclass": "β Adrenergic Blocking Drugs"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervious System",
+    "Subclass": "Antiepileptic Drugs"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervous System",
+    "Subclass": "Antianxiety Drugs"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervous System",
+    "Subclass": "Antidepressants"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervous System",
+    "Subclass": "Antiepileptic Drugs"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervous System",
+    "Subclass": "Antiparkinsonian Drugs"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervous System",
+    "Subclass": "Antipsychotic Drugs"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervous System",
+    "Subclass": "CNS Stimulants"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervous System",
+    "Subclass": "Cognition Enhancers"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervous System",
+    "Subclass": "Drugs for Mania and Bipolar Disorder"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervous System",
+    "Subclass": "General Anaesthetics"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervous System",
+    "Subclass": "Opioid Analgesics and Antagonists"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervous System",
+    "Subclass": "Preanaesthetic Medication Drugs"
+  },
+  {
+    "Main_Class": "Drugs Acting on Central Nervous System",
+    "Subclass": "Sedative-Hypnotic Drugs"
+  },
+  {
+    "Main_Class": "Drugs Acting on Kidney",
+    "Subclass": "ADH Antagonists"
+  },
+  {
+    "Main_Class": "Drugs Acting on Kidney",
+    "Subclass": "Antidiuretic Hormones"
+  },
+  {
+    "Main_Class": "Drugs Acting on Kidney",
+    "Subclass": "Diuretics"
+  },
+  {
+    "Main_Class": "Drugs Acting on Kidney",
+    "Subclass": "Drugs Relieving Urinary Tract Discomfort"
+  },
+  {
+    "Main_Class": "Drugs Acting on Kidney",
+    "Subclass": "Drugs for Renal Calculi"
+  },
+  {
+    "Main_Class": "Drugs Acting on Kidney",
+    "Subclass": "Urinary Acidifiers"
+  },
+  {
+    "Main_Class": "Drugs Acting on Kidney",
+    "Subclass": "Urinary Alkalinizers"
+  },
+  {
+    "Main_Class": "Drugs Acting on Kidney",
+    "Subclass": "Urinary Antiseptics"
+  },
+  {
+    "Main_Class": "Drugs Affecting Blood",
+    "Subclass": "Anticoagulants"
+  },
+  {
+    "Main_Class": "Drugs Affecting Blood",
+    "Subclass": "Antifibrinolytic Drugs"
+  },
+  {
+    "Main_Class": "Drugs Affecting Blood",
+    "Subclass": "Antiplatelet Drugs"
+  },
+  {
+    "Main_Class": "Drugs Affecting Blood",
+    "Subclass": "Fibrinolytic Drugs"
+  },
+  {
+    "Main_Class": "Drugs Affecting Blood",
+    "Subclass": "Hematinics"
+  },
+  {
+    "Main_Class": "Drugs Affecting Blood",
+    "Subclass": "Hemopoietic Growth Factors"
+  },
+  {
+    "Main_Class": "Drugs Affecting Blood",
+    "Subclass": "Hemostatic Drugs"
+  },
+  {
+    "Main_Class": "Drugs Affecting Blood",
+    "Subclass": "Hypolipidemic Drugs"
+  },
+  {
+    "Main_Class": "Drugs for Respiratory Disorders",
+    "Subclass": "Drugs for Bronchial Asthma"
+  },
+  {
+    "Main_Class": "Drugs for Respiratory Disorders",
+    "Subclass": "Drugs for Cough"
+  },
+  {
+    "Main_Class": "Gastrointestinal Drugs",
+    "Subclass": "Antidiarrhoeal Drugs"
+  },
+  {
+    "Main_Class": "Gastrointestinal Drugs",
+    "Subclass": "Antiemetic Drugs"
+  },
+  {
+    "Main_Class": "Gastrointestinal Drugs",
+    "Subclass": "Drugs Affecting Bile and Gallbladder"
+  },
+  {
+    "Main_Class": "Gastrointestinal Drugs",
+    "Subclass": "Drugs for Acid Peptic Disorders"
+  },
+  {
+    "Main_Class": "Gastrointestinal Drugs",
+    "Subclass": "Drugs for Helicobacter pylori"
+  },
+  {
+    "Main_Class": "Gastrointestinal Drugs",
+    "Subclass": "Hepatic Encephalopathy Drugs"
+  },
+  {
+    "Main_Class": "Gastrointestinal Drugs",
+    "Subclass": "Hepatoprotective Drugs"
+  },
+  {
+    "Main_Class": "Gastrointestinal Drugs",
+    "Subclass": "Laxatives"
+  },
+  {
+    "Main_Class": "Gastrointestinal Drugs",
+    "Subclass": "Prokinetic Drugs"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Androgens and Related Drugs"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Anterior Pituitary Hormones"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Corticosteroids"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Drugs Altering Anterior Pituitary Hormone Secretion"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Drugs for Erectile Dysfunction"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Estrogens and Related Drugs"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Hormonal Contraceptives and Fertility Drugs"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Hormones and Drugs Affecting Calcium Balance"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Insulins"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Oral Antidiabetic Drugs"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Other Parenteral Antidiabetics"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Progestins"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Thyroid Hormone"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Thyroid Inhibitors"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Uterine Relaxants"
+  },
+  {
+    "Main_Class": "Hormones and Related Drugs",
+    "Subclass": "Uterine Stimulants"
+  }
+]

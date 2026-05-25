@@ -1,0 +1,1553 @@
+[
+  {
+    "Mechanism_Category_Tags": "30S ribosomal inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "5 HT4 agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "5-HT1A partial agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "50S ribosomal inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "ACE inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "ACE inhibitor prodrug"
+  },
+  {
+    "Mechanism_Category_Tags": "AT1 receptor blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "AV nodal blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Acid stable macrolide"
+  },
+  {
+    "Mechanism_Category_Tags": "Acid stable oral penicillin"
+  },
+  {
+    "Mechanism_Category_Tags": "Activates antithrombin III"
+  },
+  {
+    "Mechanism_Category_Tags": "Active isomer of cetirizine"
+  },
+  {
+    "Mechanism_Category_Tags": "Active metabolite of loratadine"
+  },
+  {
+    "Mechanism_Category_Tags": "Active vitamin D metabolite"
+  },
+  {
+    "Mechanism_Category_Tags": "Adenosine deaminase resistant analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Adsorbent"
+  },
+  {
+    "Mechanism_Category_Tags": "Adsorbent and antisecretory action"
+  },
+  {
+    "Mechanism_Category_Tags": "Alkaline urine production"
+  },
+  {
+    "Mechanism_Category_Tags": "Anaerobic antibacterial activity"
+  },
+  {
+    "Mechanism_Category_Tags": "Androgen receptor antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Anthracycline analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Anti CMV nucleoside analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Anti-inflammatory DMARD"
+  },
+  {
+    "Mechanism_Category_Tags": "Anticonvulsant benzodiazepine"
+  },
+  {
+    "Mechanism_Category_Tags": "Antiemetic antihistamine"
+  },
+  {
+    "Mechanism_Category_Tags": "Antimalarial DMARD"
+  },
+  {
+    "Mechanism_Category_Tags": "Antimanic agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Antimanic anticonvulsant"
+  },
+  {
+    "Mechanism_Category_Tags": "Antimetabolite immunosuppressant"
+  },
+  {
+    "Mechanism_Category_Tags": "Antioxidant hepatoprotective agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Antiplatelet prostacyclin analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Antipseudomonal aminoglycoside"
+  },
+  {
+    "Mechanism_Category_Tags": "Antipseudomonal cephalosporin"
+  },
+  {
+    "Mechanism_Category_Tags": "Antipseudomonal penicillin"
+  },
+  {
+    "Mechanism_Category_Tags": "Antisecretory"
+  },
+  {
+    "Mechanism_Category_Tags": "Antisecretory antidiarrhoeal"
+  },
+  {
+    "Mechanism_Category_Tags": "Antisecretory premedication"
+  },
+  {
+    "Mechanism_Category_Tags": "Antiserotonin property"
+  },
+  {
+    "Mechanism_Category_Tags": "Antispasmodic"
+  },
+  {
+    "Mechanism_Category_Tags": "Antistaphylococcal penicillin"
+  },
+  {
+    "Mechanism_Category_Tags": "Antitubercular aminoglycoside"
+  },
+  {
+    "Mechanism_Category_Tags": "Antivertigo and calcium channel blocking property"
+  },
+  {
+    "Mechanism_Category_Tags": "Antivertigo antihistamine"
+  },
+  {
+    "Mechanism_Category_Tags": "Anxiolytic and sedative"
+  },
+  {
+    "Mechanism_Category_Tags": "Anxiolytic antihistamine"
+  },
+  {
+    "Mechanism_Category_Tags": "Anxiolytic benzodiazepine"
+  },
+  {
+    "Mechanism_Category_Tags": "Aquaretic vasopressin antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Arteriolar vasodilator"
+  },
+  {
+    "Mechanism_Category_Tags": "Atypical serotonin dopamine antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "BCR ABL tyrosine kinase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Bactericidal urinary antiseptic"
+  },
+  {
+    "Mechanism_Category_Tags": "Basal insulin analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Binds bile acids in intestine"
+  },
+  {
+    "Mechanism_Category_Tags": "Binds ergosterol and forms membrane pores"
+  },
+  {
+    "Mechanism_Category_Tags": "Bioreductive alkylating agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Bladder relaxant"
+  },
+  {
+    "Mechanism_Category_Tags": "Blocks MurA enzyme"
+  },
+  {
+    "Mechanism_Category_Tags": "Blocks initiation complex formation"
+  },
+  {
+    "Mechanism_Category_Tags": "Blocks peripheral T4 to T3 conversion"
+  },
+  {
+    "Mechanism_Category_Tags": "Blocks viral uncoating"
+  },
+  {
+    "Mechanism_Category_Tags": "Breaks disulfide bonds in mucus"
+  },
+  {
+    "Mechanism_Category_Tags": "Broad spectrum antiepileptic"
+  },
+  {
+    "Mechanism_Category_Tags": "Broad spectrum antiprotozoal agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Broad spectrum carbapenem"
+  },
+  {
+    "Mechanism_Category_Tags": "Broad spectrum oral penicillin"
+  },
+  {
+    "Mechanism_Category_Tags": "Broad spectrum triazole antifungal"
+  },
+  {
+    "Mechanism_Category_Tags": "Bronchodilator"
+  },
+  {
+    "Mechanism_Category_Tags": "Buffered antacid"
+  },
+  {
+    "Mechanism_Category_Tags": "Bulk forming laxative"
+  },
+  {
+    "Mechanism_Category_Tags": "CCR5 antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "CD20 directed cytotoxic antibody"
+  },
+  {
+    "Mechanism_Category_Tags": "CTLA 4 inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Calcium channel blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Calcium channel modulator"
+  },
+  {
+    "Mechanism_Category_Tags": "Calcium replacement"
+  },
+  {
+    "Mechanism_Category_Tags": "Calcium sensitizer"
+  },
+  {
+    "Mechanism_Category_Tags": "Carbonic anhydrase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Cardioselective calcium channel blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Cardioselective β1 blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Cardiovascular stable anaesthetic"
+  },
+  {
+    "Mechanism_Category_Tags": "Cell membrane disruption"
+  },
+  {
+    "Mechanism_Category_Tags": "Cell wall synthesis inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Central acetylcholinesterase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Central analgesic"
+  },
+  {
+    "Mechanism_Category_Tags": "Central anticholinergic"
+  },
+  {
+    "Mechanism_Category_Tags": "Central cough suppressant"
+  },
+  {
+    "Mechanism_Category_Tags": "Central α2 agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Centrally acting reversible inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Cervical ripening agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Cervical ripening and gastric cytoprotection"
+  },
+  {
+    "Mechanism_Category_Tags": "Class III antiarrhythmic property"
+  },
+  {
+    "Mechanism_Category_Tags": "Cognitive enhancer"
+  },
+  {
+    "Mechanism_Category_Tags": "Combined α and β blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Converts plasminogen to plasmin"
+  },
+  {
+    "Mechanism_Category_Tags": "Corrects dehydration and electrolyte imbalance"
+  },
+  {
+    "Mechanism_Category_Tags": "Cysteinyl leukotriene receptor blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Cytoprotective prostaglandin analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "D2 antagonist with prokinetic action"
+  },
+  {
+    "Mechanism_Category_Tags": "D2 blocker and acetylcholinesterase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "D2 receptor agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "D2 receptor blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "D3 receptor agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "DNA alkylating agent"
+  },
+  {
+    "Mechanism_Category_Tags": "DNA cross linking agent"
+  },
+  {
+    "Mechanism_Category_Tags": "DNA damaging antimicrobial"
+  },
+  {
+    "Mechanism_Category_Tags": "DNA damaging protozoacidal agent"
+  },
+  {
+    "Mechanism_Category_Tags": "DNA gyrase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "DNA polymerase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "DNA strand breakage in anaerobes"
+  },
+  {
+    "Mechanism_Category_Tags": "DNA synthesis inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Delays carbohydrate absorption"
+  },
+  {
+    "Mechanism_Category_Tags": "Dihydrofolate reductase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Dihydropteroate synthase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Direct factor IIa inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Direct factor Xa inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Direct renin inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Direct viral DNA polymerase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Disrupts mitotic spindle function"
+  },
+  {
+    "Mechanism_Category_Tags": "Dissociative anaesthetic"
+  },
+  {
+    "Mechanism_Category_Tags": "Dissolves cholesterol gallstones"
+  },
+  {
+    "Mechanism_Category_Tags": "Dopamine norepinephrine reuptake inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Dopamine preserving agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Dopamine receptor agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Dopamine release enhancer"
+  },
+  {
+    "Mechanism_Category_Tags": "Dopamine replacement"
+  },
+  {
+    "Mechanism_Category_Tags": "Ductus arteriosus maintenance"
+  },
+  {
+    "Mechanism_Category_Tags": "EGFR receptor antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "EGFR tyrosine kinase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Emergency contraceptive progestin"
+  },
+  {
+    "Mechanism_Category_Tags": "Enhanced gram negative activity"
+  },
+  {
+    "Mechanism_Category_Tags": "Enhanced gram positive and anaerobic activity"
+  },
+  {
+    "Mechanism_Category_Tags": "Enhances antiviral immune response"
+  },
+  {
+    "Mechanism_Category_Tags": "Eradicates hepatic hypnozoites"
+  },
+  {
+    "Mechanism_Category_Tags": "Estrogen receptor antagonist in breast tissue"
+  },
+  {
+    "Mechanism_Category_Tags": "Eugeroic agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Expanded gram negative activity"
+  },
+  {
+    "Mechanism_Category_Tags": "Extended gram negative activity"
+  },
+  {
+    "Mechanism_Category_Tags": "Extended gram negative and gram positive activity"
+  },
+  {
+    "Mechanism_Category_Tags": "Extended spectrum penicillin"
+  },
+  {
+    "Mechanism_Category_Tags": "Extended spectrum triazole antifungal"
+  },
+  {
+    "Mechanism_Category_Tags": "Factor Xa predominant inhibition"
+  },
+  {
+    "Mechanism_Category_Tags": "Filtered osmotic agent"
+  },
+  {
+    "Mechanism_Category_Tags": "First generation quinolone"
+  },
+  {
+    "Mechanism_Category_Tags": "Folate replacement therapy"
+  },
+  {
+    "Mechanism_Category_Tags": "Folate synthesis inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Forms activator complex with plasminogen"
+  },
+  {
+    "Mechanism_Category_Tags": "Free radical mediated parasite killing"
+  },
+  {
+    "Mechanism_Category_Tags": "GABA enhancer"
+  },
+  {
+    "Mechanism_Category_Tags": "GABA-A facilitator"
+  },
+  {
+    "Mechanism_Category_Tags": "GH receptor blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "GLP-1 receptor agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "GPIIb/IIIa receptor blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Generates free radicals causing DNA strand breaks"
+  },
+  {
+    "Mechanism_Category_Tags": "GnRH agonist causing pituitary desensitization"
+  },
+  {
+    "Mechanism_Category_Tags": "Gp41 fusion inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Gram negative aerobic activity"
+  },
+  {
+    "Mechanism_Category_Tags": "H1 agonist and weak H3 antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "H1 blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "H1 blocker highly sedative"
+  },
+  {
+    "Mechanism_Category_Tags": "H1 blocker with mast cell stabilization"
+  },
+  {
+    "Mechanism_Category_Tags": "H1 receptor blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "H2 receptor blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "HER2 receptor antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "HIV integrase strand transfer inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "HIV protease inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "HIV protease inhibitor and CYP inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "HMG-CoA reductase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Heme detoxification inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Heme polymerization inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "High potency D2 blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Highly selective β1 blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Highly β1 selective"
+  },
+  {
+    "Mechanism_Category_Tags": "Hormone replacement therapy"
+  },
+  {
+    "Mechanism_Category_Tags": "Hyperosmotic agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Hypnotic benzodiazepine"
+  },
+  {
+    "Mechanism_Category_Tags": "IL-5 antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "IgE neutralizing antibody"
+  },
+  {
+    "Mechanism_Category_Tags": "Immunosuppressant"
+  },
+  {
+    "Mechanism_Category_Tags": "Increases platelet cAMP"
+  },
+  {
+    "Mechanism_Category_Tags": "Increases uveoscleral outflow"
+  },
+  {
+    "Mechanism_Category_Tags": "Incretin enhancer"
+  },
+  {
+    "Mechanism_Category_Tags": "Indirect acting agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Indirect factor Xa inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Induces nephrogenic diabetes insipidus"
+  },
+  {
+    "Mechanism_Category_Tags": "Influenza neuraminidase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhaled glucocorticoid"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits GH secretion"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits alanine incorporation"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits cell wall synthesis"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits ergosterol biosynthesis"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits ergosterol synthesis"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits fungal DNA and RNA synthesis"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits fungal cell wall synthesis"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits hormone release"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits intestinal cholesterol absorption"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits osteoclastic bone resorption"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits parasite metabolism"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits peptidoglycan synthesis"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits plasminogen activation"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits thyroid hormone synthesis"
+  },
+  {
+    "Mechanism_Category_Tags": "Inhibits viral RNA synthesis"
+  },
+  {
+    "Mechanism_Category_Tags": "Injectable COX-2 inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Insulin sensitizer"
+  },
+  {
+    "Mechanism_Category_Tags": "Intercalates DNA"
+  },
+  {
+    "Mechanism_Category_Tags": "Interferes with protozoal DNA"
+  },
+  {
+    "Mechanism_Category_Tags": "Intermediate acting benzodiazepine"
+  },
+  {
+    "Mechanism_Category_Tags": "Intermediate acting glucocorticoid"
+  },
+  {
+    "Mechanism_Category_Tags": "Intermediate cardiac and vascular action"
+  },
+  {
+    "Mechanism_Category_Tags": "Intermediate duration insulin"
+  },
+  {
+    "Mechanism_Category_Tags": "Intravenous iron preparation"
+  },
+  {
+    "Mechanism_Category_Tags": "Irreversible COX inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Irreversible COX-1 inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Irreversible MAO inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Irreversible proton pump inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "L type calcium channel blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Labour induction agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Late sodium current inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Less nephrotoxic platinum analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Leukotriene synthesis inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Lipid soluble alkylating agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Lipid soluble tetracycline"
+  },
+  {
+    "Mechanism_Category_Tags": "Local analgesic action on urinary tract"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting 5 HT3 blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting 5-HT3 blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting ACE inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting D2 agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting G-CSF analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting GLP-1 agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting NSAID"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting PDE-5 inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting azalide"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting barbiturate"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting benzodiazepine"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting blood schizonticide"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting bronchodilator"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting carbapenem"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting depot antipsychotic"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting depot penicillin"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting erythropoietin analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting glucocorticoid"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting glycopeptide"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting muscarinic antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting nitrate"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting nitroimidazole"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting opioid antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting progestin"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting somatostatin analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting sulfonamide"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting tPA analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting tetracycline"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting thiazide like diuretic"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting thiazide-like diuretic"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting third generation cephalosporin"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting triptan"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting vasopressin analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting vitamin B12 preparation"
+  },
+  {
+    "Mechanism_Category_Tags": "Long acting β2 agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Loop diuretic"
+  },
+  {
+    "Mechanism_Category_Tags": "Lubricant laxative"
+  },
+  {
+    "Mechanism_Category_Tags": "Luminal amoebicide"
+  },
+  {
+    "Mechanism_Category_Tags": "Lympholytic glucocorticoid"
+  },
+  {
+    "Mechanism_Category_Tags": "M3 selective antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "MRSA active cephalosporin"
+  },
+  {
+    "Mechanism_Category_Tags": "Maintenance inhalational anaesthetic"
+  },
+  {
+    "Mechanism_Category_Tags": "Mast cell stabilizer"
+  },
+  {
+    "Mechanism_Category_Tags": "Membrane permeability alteration"
+  },
+  {
+    "Mechanism_Category_Tags": "Membrane stabilizer"
+  },
+  {
+    "Mechanism_Category_Tags": "Metabolic antianginal"
+  },
+  {
+    "Mechanism_Category_Tags": "Methylating agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Microtubule assembly inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Microtubule inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Microtubule stabilizer"
+  },
+  {
+    "Mechanism_Category_Tags": "Mineralocorticoid activity"
+  },
+  {
+    "Mechanism_Category_Tags": "Mixed acting agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Monoamine releasing agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Mucokinetic and mucolytic"
+  },
+  {
+    "Mechanism_Category_Tags": "Mucokinetic expectorant"
+  },
+  {
+    "Mechanism_Category_Tags": "Mucopolysaccharide depolymerizer"
+  },
+  {
+    "Mechanism_Category_Tags": "Mucoregulator"
+  },
+  {
+    "Mechanism_Category_Tags": "Mucosal protective agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Mucosal protective agent and anti H pylori action"
+  },
+  {
+    "Mechanism_Category_Tags": "Mucosal protective and antibacterial action"
+  },
+  {
+    "Mechanism_Category_Tags": "Multikinase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Multiple mechanism antiepileptic"
+  },
+  {
+    "Mechanism_Category_Tags": "Multitarget antifolate"
+  },
+  {
+    "Mechanism_Category_Tags": "Muscarinic agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Muscarinic and nicotinic agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Muscarinic antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Mydriatic and cycloplegic"
+  },
+  {
+    "Mechanism_Category_Tags": "NMDA receptor antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "NO donor and potassium channel opener"
+  },
+  {
+    "Mechanism_Category_Tags": "NO releasing β1 blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "NS5A inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "NS5B polymerase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Na K ATPase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Na-Cl cotransporter inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Na-K-2Cl cotransporter inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Neutralizes gastric acid"
+  },
+  {
+    "Mechanism_Category_Tags": "Neutralizes heparin"
+  },
+  {
+    "Mechanism_Category_Tags": "Nicotinic receptor agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Nitric oxide donor"
+  },
+  {
+    "Mechanism_Category_Tags": "Nitric oxide releasing"
+  },
+  {
+    "Mechanism_Category_Tags": "Non nucleoside reverse transcriptase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Non-sulfonamide loop diuretic"
+  },
+  {
+    "Mechanism_Category_Tags": "Nonabsorbable luminal amoebicide"
+  },
+  {
+    "Mechanism_Category_Tags": "Nonopioid cough suppressant"
+  },
+  {
+    "Mechanism_Category_Tags": "Nonpurine xanthine oxidase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Nonselective COX inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Nonselective irreversible blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Nonselective reversible blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Nonselective β blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Nonsteroidal aromatase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Nucleoside reverse transcriptase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Nucleotide reverse transcriptase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Opioid antitussive"
+  },
+  {
+    "Mechanism_Category_Tags": "Oral first generation cephalosporin"
+  },
+  {
+    "Mechanism_Category_Tags": "Oral iron preparation"
+  },
+  {
+    "Mechanism_Category_Tags": "Oral methylating agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Oral prodrug of 5 fluorouracil"
+  },
+  {
+    "Mechanism_Category_Tags": "Oral prodrug of ganciclovir"
+  },
+  {
+    "Mechanism_Category_Tags": "Oral second generation cephalosporin"
+  },
+  {
+    "Mechanism_Category_Tags": "Oral third generation cephalosporin"
+  },
+  {
+    "Mechanism_Category_Tags": "Orally active androgen"
+  },
+  {
+    "Mechanism_Category_Tags": "Orally active estrogen"
+  },
+  {
+    "Mechanism_Category_Tags": "Orally active progestin"
+  },
+  {
+    "Mechanism_Category_Tags": "Osmotic bowel evacuant"
+  },
+  {
+    "Mechanism_Category_Tags": "Osmotic stool softener"
+  },
+  {
+    "Mechanism_Category_Tags": "Overcomes tetracycline resistance"
+  },
+  {
+    "Mechanism_Category_Tags": "P2Y12 receptor blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "PAF antagonist property"
+  },
+  {
+    "Mechanism_Category_Tags": "PCSK9 inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "PD 1 receptor inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "PDE-5 inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "PDE3 inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "PPAR-α agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "PPAR-γ agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "PTH analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Pancreatic islet cell toxic agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Parasympatholytic"
+  },
+  {
+    "Mechanism_Category_Tags": "Parenteral neuraminidase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Partial agonist at serotonin receptors"
+  },
+  {
+    "Mechanism_Category_Tags": "Partial dopamine agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Partial nicotinic receptor agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Partial seizure drug"
+  },
+  {
+    "Mechanism_Category_Tags": "Penicillinase resistant oral penicillin"
+  },
+  {
+    "Mechanism_Category_Tags": "Peripheral cough suppressant"
+  },
+  {
+    "Mechanism_Category_Tags": "Peripheral dopa decarboxylase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Peripheral opioid agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Peripheral selective H1 blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Peripheral μ opioid agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Phosphodiesterase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Physiological androgen"
+  },
+  {
+    "Mechanism_Category_Tags": "Physiological estrogen"
+  },
+  {
+    "Mechanism_Category_Tags": "Physiological progestin"
+  },
+  {
+    "Mechanism_Category_Tags": "Plasminogen activator"
+  },
+  {
+    "Mechanism_Category_Tags": "Postpartum hemorrhage treatment"
+  },
+  {
+    "Mechanism_Category_Tags": "Potassium channel blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Potassium channel blocker and β blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Potassium channel opener"
+  },
+  {
+    "Mechanism_Category_Tags": "Potassium sparing diuretic"
+  },
+  {
+    "Mechanism_Category_Tags": "Potassium sparing diuretic ENaC blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Potassium sparing diuretic aldosterone antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Potent D2 blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Potent analgesic NSAID"
+  },
+  {
+    "Mechanism_Category_Tags": "Potent antiinflammatory NSAID"
+  },
+  {
+    "Mechanism_Category_Tags": "Potent sodium channel blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Potent volatile anaesthetic"
+  },
+  {
+    "Mechanism_Category_Tags": "Potent μ agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Predominantly gram positive activity"
+  },
+  {
+    "Mechanism_Category_Tags": "Predominantly α agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Preferential COX-2 inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Preferential factor Xa inhibition"
+  },
+  {
+    "Mechanism_Category_Tags": "Prevents uric acid stones"
+  },
+  {
+    "Mechanism_Category_Tags": "Prodrug NSAID"
+  },
+  {
+    "Mechanism_Category_Tags": "Prodrug inhaled glucocorticoid"
+  },
+  {
+    "Mechanism_Category_Tags": "Prodrug of acyclovir"
+  },
+  {
+    "Mechanism_Category_Tags": "Prodrug of aprepitant"
+  },
+  {
+    "Mechanism_Category_Tags": "Prodrug of penciclovir"
+  },
+  {
+    "Mechanism_Category_Tags": "Prodrug of phenytoin"
+  },
+  {
+    "Mechanism_Category_Tags": "Prodrug triazole antifungal"
+  },
+  {
+    "Mechanism_Category_Tags": "Prodrug β2 agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Progesterone receptor antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Promotes clotting factor synthesis"
+  },
+  {
+    "Mechanism_Category_Tags": "Promotes glycosuria"
+  },
+  {
+    "Mechanism_Category_Tags": "Protein anabolic effect"
+  },
+  {
+    "Mechanism_Category_Tags": "Protein synthesis inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Pure opioid antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Purine synthesis inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Pyrimidine synthesis inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "RAF kinase and VEGFR inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Rapid acting antimalarial"
+  },
+  {
+    "Mechanism_Category_Tags": "Rapid induction inhalational anaesthetic"
+  },
+  {
+    "Mechanism_Category_Tags": "Rapid recovery anaesthetic"
+  },
+  {
+    "Mechanism_Category_Tags": "Recombinant human growth hormone"
+  },
+  {
+    "Mechanism_Category_Tags": "Reduce urinary calcium excretion"
+  },
+  {
+    "Mechanism_Category_Tags": "Reduces VLDL synthesis"
+  },
+  {
+    "Mechanism_Category_Tags": "Reduces ammonia levels"
+  },
+  {
+    "Mechanism_Category_Tags": "Reduces aqueous humor formation"
+  },
+  {
+    "Mechanism_Category_Tags": "Reduces intestinal ammonia production"
+  },
+  {
+    "Mechanism_Category_Tags": "Releases formaldehyde in acidic urine"
+  },
+  {
+    "Mechanism_Category_Tags": "Resistant to aminoglycoside inactivating enzymes"
+  },
+  {
+    "Mechanism_Category_Tags": "Resistant to staphylococcal penicillinase"
+  },
+  {
+    "Mechanism_Category_Tags": "Respiratory fluoroquinolone"
+  },
+  {
+    "Mechanism_Category_Tags": "Reversible MAO-A inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Reversible P2Y12 blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Reversible inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "SV2A modulator"
+  },
+  {
+    "Mechanism_Category_Tags": "Saline osmotic purgative"
+  },
+  {
+    "Mechanism_Category_Tags": "Second generation"
+  },
+  {
+    "Mechanism_Category_Tags": "Second generation NNRTI"
+  },
+  {
+    "Mechanism_Category_Tags": "Second generation sulfonylurea"
+  },
+  {
+    "Mechanism_Category_Tags": "Second generation triazole antifungal"
+  },
+  {
+    "Mechanism_Category_Tags": "Secretolytic expectorant"
+  },
+  {
+    "Mechanism_Category_Tags": "Secretory expectorant"
+  },
+  {
+    "Mechanism_Category_Tags": "Sedative antihistamine"
+  },
+  {
+    "Mechanism_Category_Tags": "Selective 5 HT3 receptor blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Selective 5-HT3 blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Selective COX-2 inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Selective MAO-B inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Selective V2 receptor antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Selective estrogen receptor modulator"
+  },
+  {
+    "Mechanism_Category_Tags": "Selective serotonin reuptake inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Selective α1 antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Selective α1 blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Semisynthetic macrolide"
+  },
+  {
+    "Mechanism_Category_Tags": "Sequential folate synthesis blockade"
+  },
+  {
+    "Mechanism_Category_Tags": "Serotonergic tricyclic antidepressant"
+  },
+  {
+    "Mechanism_Category_Tags": "Serotonin dopamine antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Serotonin norepinephrine reuptake inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Short acting anxiolytic"
+  },
+  {
+    "Mechanism_Category_Tags": "Short acting benzodiazepine"
+  },
+  {
+    "Mechanism_Category_Tags": "Short acting glucocorticoid"
+  },
+  {
+    "Mechanism_Category_Tags": "Short acting insulin"
+  },
+  {
+    "Mechanism_Category_Tags": "Short acting insulin secretagogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Short acting muscarinic antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Short acting mydriatic"
+  },
+  {
+    "Mechanism_Category_Tags": "Short acting reversible inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Short acting β2 agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Sodium channel blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Sodium channel blocker with β blockade"
+  },
+  {
+    "Mechanism_Category_Tags": "Squalene epoxidase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Steroidal irreversible aromatase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Stimulant laxative"
+  },
+  {
+    "Mechanism_Category_Tags": "Stimulates erythropoiesis"
+  },
+  {
+    "Mechanism_Category_Tags": "Stimulates neutrophil production"
+  },
+  {
+    "Mechanism_Category_Tags": "Substance P antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Synergistic 50S inhibition"
+  },
+  {
+    "Mechanism_Category_Tags": "Synthetic thyroxine"
+  },
+  {
+    "Mechanism_Category_Tags": "Synthetic triiodothyronine"
+  },
+  {
+    "Mechanism_Category_Tags": "Systemic antacid"
+  },
+  {
+    "Mechanism_Category_Tags": "Systemic ergosterol synthesis inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Systemic glucocorticoid"
+  },
+  {
+    "Mechanism_Category_Tags": "T-type calcium channel blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "TNF-α antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Thiazide diuretic"
+  },
+  {
+    "Mechanism_Category_Tags": "Thiazide-like diuretic"
+  },
+  {
+    "Mechanism_Category_Tags": "Third generation"
+  },
+  {
+    "Mechanism_Category_Tags": "Third generation platinum analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Third generation sulfonylurea"
+  },
+  {
+    "Mechanism_Category_Tags": "Third generation β blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "Thymidylate synthase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Thyroid ablation"
+  },
+  {
+    "Mechanism_Category_Tags": "Topical and oral nonabsorbable aminoglycoside"
+  },
+  {
+    "Mechanism_Category_Tags": "Topical antifungal agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Topical antihistamine"
+  },
+  {
+    "Mechanism_Category_Tags": "Topical ergosterol synthesis inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Topical imidazole antifungal"
+  },
+  {
+    "Mechanism_Category_Tags": "Topical polyene antifungal"
+  },
+  {
+    "Mechanism_Category_Tags": "Topical α agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Topoisomerase I inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Topoisomerase II inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Topoisomerase II inhibitor and free radical formation"
+  },
+  {
+    "Mechanism_Category_Tags": "Tricyclic antidepressant"
+  },
+  {
+    "Mechanism_Category_Tags": "Triptan serotonin agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Ultra broad spectrum β lactam"
+  },
+  {
+    "Mechanism_Category_Tags": "Ultra long acting basal insulin"
+  },
+  {
+    "Mechanism_Category_Tags": "Ultra rapid acting insulin"
+  },
+  {
+    "Mechanism_Category_Tags": "Ultra short acting"
+  },
+  {
+    "Mechanism_Category_Tags": "Ultra short acting barbiturate"
+  },
+  {
+    "Mechanism_Category_Tags": "Uricosuric agent"
+  },
+  {
+    "Mechanism_Category_Tags": "Urinary antiseptic antibacterial"
+  },
+  {
+    "Mechanism_Category_Tags": "Urinary fluoroquinolone"
+  },
+  {
+    "Mechanism_Category_Tags": "Urine acidification"
+  },
+  {
+    "Mechanism_Category_Tags": "Urine alkalinization"
+  },
+  {
+    "Mechanism_Category_Tags": "Uroselective α1A antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Uterine relaxant"
+  },
+  {
+    "Mechanism_Category_Tags": "Uterine stimulant"
+  },
+  {
+    "Mechanism_Category_Tags": "V1 and V2 receptor agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "V2 receptor agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "VEGF neutralizing antibody"
+  },
+  {
+    "Mechanism_Category_Tags": "VEGFR and PDGFR inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Very rapid recovery inhalational anaesthetic"
+  },
+  {
+    "Mechanism_Category_Tags": "Viral DNA polymerase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Vitamin B12 replacement"
+  },
+  {
+    "Mechanism_Category_Tags": "Vitamin D analogue"
+  },
+  {
+    "Mechanism_Category_Tags": "Vitamin K antagonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Vitamin K epoxide reductase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Weak antiinflammatory action"
+  },
+  {
+    "Mechanism_Category_Tags": "Weak inhalational anaesthetic"
+  },
+  {
+    "Mechanism_Category_Tags": "Weak peripheral COX inhibition"
+  },
+  {
+    "Mechanism_Category_Tags": "Weak μ agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "Weak μ agonist and monoamine reuptake inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "With ISA"
+  },
+  {
+    "Mechanism_Category_Tags": "Without ISA"
+  },
+  {
+    "Mechanism_Category_Tags": "Xanthine bronchodilator"
+  },
+  {
+    "Mechanism_Category_Tags": "Xanthine oxidase inhibitor"
+  },
+  {
+    "Mechanism_Category_Tags": "Z-drug hypnotic"
+  },
+  {
+    "Mechanism_Category_Tags": "α and β agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "α1 agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "α2 agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "β agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "β lactamase protected antipseudomonal penicillin"
+  },
+  {
+    "Mechanism_Category_Tags": "β lactamase protected penicillin"
+  },
+  {
+    "Mechanism_Category_Tags": "β1 agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "β1 selective agonist"
+  },
+  {
+    "Mechanism_Category_Tags": "β1 selective blocker"
+  },
+  {
+    "Mechanism_Category_Tags": "μ receptor agonist"
+  }
+]

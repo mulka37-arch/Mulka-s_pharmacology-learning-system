@@ -1,0 +1,1334 @@
+[
+  {
+    "Subclass": "5-HT Antagonists",
+    "Sub_Subclass": "5-HT3 antagonists"
+  },
+  {
+    "Subclass": "ADH Antagonists",
+    "Sub_Subclass": "Tetracycline antagonists"
+  },
+  {
+    "Subclass": "ADH Antagonists",
+    "Sub_Subclass": "Vasopressin antagonists"
+  },
+  {
+    "Subclass": "Adrenergic Drugs",
+    "Sub_Subclass": "CNS stimulants"
+  },
+  {
+    "Subclass": "Adrenergic Drugs",
+    "Sub_Subclass": "Catecholamines"
+  },
+  {
+    "Subclass": "Adrenergic Drugs",
+    "Sub_Subclass": "Nasal decongestants"
+  },
+  {
+    "Subclass": "Adrenergic Drugs",
+    "Sub_Subclass": "Noncatecholamines"
+  },
+  {
+    "Subclass": "Alkylating Agents",
+    "Sub_Subclass": "Alkyl sulfonates"
+  },
+  {
+    "Subclass": "Alkylating Agents",
+    "Sub_Subclass": "Nitrogen mustards"
+  },
+  {
+    "Subclass": "Alkylating Agents",
+    "Sub_Subclass": "Nitrosoureas"
+  },
+  {
+    "Subclass": "Alkylating Agents",
+    "Sub_Subclass": "Triazenes"
+  },
+  {
+    "Subclass": "Allylamine Antifungals",
+    "Sub_Subclass": "Allylamines"
+  },
+  {
+    "Subclass": "Androgens and Related Drugs",
+    "Sub_Subclass": "Anabolic steroids"
+  },
+  {
+    "Subclass": "Androgens and Related Drugs",
+    "Sub_Subclass": "Natural androgens"
+  },
+  {
+    "Subclass": "Androgens and Related Drugs",
+    "Sub_Subclass": "Synthetic androgens"
+  },
+  {
+    "Subclass": "Anterior Pituitary Hormones",
+    "Sub_Subclass": "Growth hormone"
+  },
+  {
+    "Subclass": "Anterior Pituitary Hormones",
+    "Sub_Subclass": "Growth hormone inhibitors"
+  },
+  {
+    "Subclass": "Anti Amoebic Drugs",
+    "Sub_Subclass": "Luminal amoebicides"
+  },
+  {
+    "Subclass": "Anti Amoebic Drugs",
+    "Sub_Subclass": "Nitroimidazoles"
+  },
+  {
+    "Subclass": "Anti Hepatitis Drugs",
+    "Sub_Subclass": "HCV NS5A inhibitors"
+  },
+  {
+    "Subclass": "Anti Hepatitis Drugs",
+    "Sub_Subclass": "HCV polymerase inhibitors"
+  },
+  {
+    "Subclass": "Anti Influenza Drugs",
+    "Sub_Subclass": "M2 channel inhibitors"
+  },
+  {
+    "Subclass": "Anti Influenza Drugs",
+    "Sub_Subclass": "Neuraminidase inhibitors"
+  },
+  {
+    "Subclass": "Anti Protozoal Drugs",
+    "Sub_Subclass": "Thiazolides"
+  },
+  {
+    "Subclass": "Antianginal Drugs",
+    "Sub_Subclass": "Metabolic modulators"
+  },
+  {
+    "Subclass": "Antianginal Drugs",
+    "Sub_Subclass": "Organic nitrates"
+  },
+  {
+    "Subclass": "Antianginal Drugs",
+    "Sub_Subclass": "Potassium channel openers"
+  },
+  {
+    "Subclass": "Antianxiety Drugs",
+    "Sub_Subclass": "Benzodiazepines"
+  },
+  {
+    "Subclass": "Antianxiety Drugs",
+    "Sub_Subclass": "Nonbenzodiazepine anxiolytics"
+  },
+  {
+    "Subclass": "Antiarrhythmic Drugs",
+    "Sub_Subclass": "Class IA antiarrhythmics"
+  },
+  {
+    "Subclass": "Antiarrhythmic Drugs",
+    "Sub_Subclass": "Class IB antiarrhythmics"
+  },
+  {
+    "Subclass": "Antiarrhythmic Drugs",
+    "Sub_Subclass": "Class IC antiarrhythmics"
+  },
+  {
+    "Subclass": "Antiarrhythmic Drugs",
+    "Sub_Subclass": "Class III antiarrhythmics"
+  },
+  {
+    "Subclass": "Antiarrhythmic Drugs",
+    "Sub_Subclass": "Class IV antiarrhythmics"
+  },
+  {
+    "Subclass": "Antiarrhythmic Drugs",
+    "Sub_Subclass": "Miscellaneous antiarrhythmics"
+  },
+  {
+    "Subclass": "Anticholinergic Drugs",
+    "Sub_Subclass": "Antiparkinsonian antimuscarinics"
+  },
+  {
+    "Subclass": "Anticholinergic Drugs",
+    "Sub_Subclass": "Bronchodilator antimuscarinics"
+  },
+  {
+    "Subclass": "Anticholinergic Drugs",
+    "Sub_Subclass": "Natural alkaloids"
+  },
+  {
+    "Subclass": "Anticholinergic Drugs",
+    "Sub_Subclass": "Ophthalmic antimuscarinics"
+  },
+  {
+    "Subclass": "Anticholinergic Drugs",
+    "Sub_Subclass": "Semisynthetic derivatives"
+  },
+  {
+    "Subclass": "Anticholinergic Drugs",
+    "Sub_Subclass": "Synthetic antimuscarinics"
+  },
+  {
+    "Subclass": "Anticholinergic Drugs",
+    "Sub_Subclass": "Urinary antispasmodics"
+  },
+  {
+    "Subclass": "Anticoagulants",
+    "Sub_Subclass": "Direct factor Xa inhibitors"
+  },
+  {
+    "Subclass": "Anticoagulants",
+    "Sub_Subclass": "Direct thrombin inhibitors"
+  },
+  {
+    "Subclass": "Anticoagulants",
+    "Sub_Subclass": "Low molecular weight heparins"
+  },
+  {
+    "Subclass": "Anticoagulants",
+    "Sub_Subclass": "Oral vitamin K antagonists"
+  },
+  {
+    "Subclass": "Anticoagulants",
+    "Sub_Subclass": "Parenteral anticoagulants"
+  },
+  {
+    "Subclass": "Anticoagulants",
+    "Sub_Subclass": "Selective factor Xa inhibitors"
+  },
+  {
+    "Subclass": "Antidepressants",
+    "Sub_Subclass": "MAO inhibitors"
+  },
+  {
+    "Subclass": "Antidepressants",
+    "Sub_Subclass": "SNRIs"
+  },
+  {
+    "Subclass": "Antidepressants",
+    "Sub_Subclass": "SSRIs"
+  },
+  {
+    "Subclass": "Antidepressants",
+    "Sub_Subclass": "TCAs"
+  },
+  {
+    "Subclass": "Antidiarrhoeal Drugs",
+    "Sub_Subclass": "Adsorbents"
+  },
+  {
+    "Subclass": "Antidiarrhoeal Drugs",
+    "Sub_Subclass": "Enkephalinase inhibitors"
+  },
+  {
+    "Subclass": "Antidiarrhoeal Drugs",
+    "Sub_Subclass": "Fluid electrolyte replacement"
+  },
+  {
+    "Subclass": "Antidiarrhoeal Drugs",
+    "Sub_Subclass": "Opioid antidiarrhoeals"
+  },
+  {
+    "Subclass": "Antidiuretic Hormones",
+    "Sub_Subclass": "Vasopressin analogues"
+  },
+  {
+    "Subclass": "Antidiuretic Hormones",
+    "Sub_Subclass": "Vasopressin preparations"
+  },
+  {
+    "Subclass": "Antiemetic Drugs",
+    "Sub_Subclass": "5 HT3 antagonists"
+  },
+  {
+    "Subclass": "Antiemetic Drugs",
+    "Sub_Subclass": "Anticholinergics"
+  },
+  {
+    "Subclass": "Antiemetic Drugs",
+    "Sub_Subclass": "Antihistamines"
+  },
+  {
+    "Subclass": "Antiemetic Drugs",
+    "Sub_Subclass": "Dopamine antagonists"
+  },
+  {
+    "Subclass": "Antiemetic Drugs",
+    "Sub_Subclass": "NK1 receptor antagonists"
+  },
+  {
+    "Subclass": "Antiepileptic Drugs",
+    "Sub_Subclass": "Absence seizure drugs"
+  },
+  {
+    "Subclass": "Antiepileptic Drugs",
+    "Sub_Subclass": "Broad spectrum antiepileptics"
+  },
+  {
+    "Subclass": "Antiepileptic Drugs",
+    "Sub_Subclass": "GABA analogues"
+  },
+  {
+    "Subclass": "Antiepileptic Drugs",
+    "Sub_Subclass": "Newer antiepileptics"
+  },
+  {
+    "Subclass": "Antiepileptic Drugs",
+    "Sub_Subclass": "Sodium channel blockers"
+  },
+  {
+    "Subclass": "Antifibrinolytic Drugs",
+    "Sub_Subclass": "Lysine analogues"
+  },
+  {
+    "Subclass": "Antiherpes Virus Drugs",
+    "Sub_Subclass": "Nucleoside analogues"
+  },
+  {
+    "Subclass": "Antiherpes Virus Drugs",
+    "Sub_Subclass": "Nucleotide analogues"
+  },
+  {
+    "Subclass": "Antiherpes Virus Drugs",
+    "Sub_Subclass": "Pyrophosphate analogues"
+  },
+  {
+    "Subclass": "Antihypertensive Drugs",
+    "Sub_Subclass": "ACE inhibitors"
+  },
+  {
+    "Subclass": "Antihypertensive Drugs",
+    "Sub_Subclass": "Alpha blockers"
+  },
+  {
+    "Subclass": "Antihypertensive Drugs",
+    "Sub_Subclass": "Angiotensin receptor blockers"
+  },
+  {
+    "Subclass": "Antihypertensive Drugs",
+    "Sub_Subclass": "Beta blockers"
+  },
+  {
+    "Subclass": "Antihypertensive Drugs",
+    "Sub_Subclass": "Beta blockers with α blockade"
+  },
+  {
+    "Subclass": "Antihypertensive Drugs",
+    "Sub_Subclass": "Calcium channel blockers"
+  },
+  {
+    "Subclass": "Antihypertensive Drugs",
+    "Sub_Subclass": "Central sympatholytics"
+  },
+  {
+    "Subclass": "Antihypertensive Drugs",
+    "Sub_Subclass": "Direct vasodilators"
+  },
+  {
+    "Subclass": "Antihypertensive Drugs",
+    "Sub_Subclass": "Diuretics"
+  },
+  {
+    "Subclass": "Antihypertensive Drugs",
+    "Sub_Subclass": "Renin inhibitors"
+  },
+  {
+    "Subclass": "Antileishmanial Drugs",
+    "Sub_Subclass": "Alkylphosphocholines"
+  },
+  {
+    "Subclass": "Antileishmanial Drugs",
+    "Sub_Subclass": "Antimonial compounds"
+  },
+  {
+    "Subclass": "Antileishmanial Drugs",
+    "Sub_Subclass": "Aromatic diamidines"
+  },
+  {
+    "Subclass": "Antimalarial Drugs",
+    "Sub_Subclass": "Antifolate antimalarials"
+  },
+  {
+    "Subclass": "Antimalarial Drugs",
+    "Sub_Subclass": "Artemisinin combination partners"
+  },
+  {
+    "Subclass": "Antimalarial Drugs",
+    "Sub_Subclass": "Artemisinin compounds"
+  },
+  {
+    "Subclass": "Antimalarial Drugs",
+    "Sub_Subclass": "Blood schizonticides"
+  },
+  {
+    "Subclass": "Antimalarial Drugs",
+    "Sub_Subclass": "Tissue schizonticides"
+  },
+  {
+    "Subclass": "Antimetabolite Antifungals",
+    "Sub_Subclass": "Pyrimidine analogues"
+  },
+  {
+    "Subclass": "Antimetabolites",
+    "Sub_Subclass": "Dihydrofolate reductase inhibitors"
+  },
+  {
+    "Subclass": "Antimetabolites",
+    "Sub_Subclass": "Folate antagonists"
+  },
+  {
+    "Subclass": "Antimetabolites",
+    "Sub_Subclass": "Purine analogues"
+  },
+  {
+    "Subclass": "Antimetabolites",
+    "Sub_Subclass": "Pyrimidine analogues"
+  },
+  {
+    "Subclass": "Antimetabolites",
+    "Sub_Subclass": "Sulfonamide combinations"
+  },
+  {
+    "Subclass": "Antimetabolites",
+    "Sub_Subclass": "Sulfonamides"
+  },
+  {
+    "Subclass": "Antimetabolites",
+    "Sub_Subclass": "Sulfone derivatives"
+  },
+  {
+    "Subclass": "Antimitotic Antifungals",
+    "Sub_Subclass": "Microtubule inhibitors"
+  },
+  {
+    "Subclass": "Antiparkinsonian Drugs",
+    "Sub_Subclass": "Central anticholinergics"
+  },
+  {
+    "Subclass": "Antiparkinsonian Drugs",
+    "Sub_Subclass": "Dopa decarboxylase inhibitors"
+  },
+  {
+    "Subclass": "Antiparkinsonian Drugs",
+    "Sub_Subclass": "Dopamine agonists"
+  },
+  {
+    "Subclass": "Antiparkinsonian Drugs",
+    "Sub_Subclass": "Dopaminergic drugs"
+  },
+  {
+    "Subclass": "Antiparkinsonian Drugs",
+    "Sub_Subclass": "MAO-B inhibitors"
+  },
+  {
+    "Subclass": "Antiparkinsonian Drugs",
+    "Sub_Subclass": "Miscellaneous antiparkinsonian drugs"
+  },
+  {
+    "Subclass": "Antiplatelet Drugs",
+    "Sub_Subclass": "ADP receptor antagonists"
+  },
+  {
+    "Subclass": "Antiplatelet Drugs",
+    "Sub_Subclass": "COX inhibitors"
+  },
+  {
+    "Subclass": "Antiplatelet Drugs",
+    "Sub_Subclass": "GPIIb/IIIa inhibitors"
+  },
+  {
+    "Subclass": "Antiplatelet Drugs",
+    "Sub_Subclass": "PDE inhibitors"
+  },
+  {
+    "Subclass": "Antipsychotic Drugs",
+    "Sub_Subclass": "Atypical antipsychotics"
+  },
+  {
+    "Subclass": "Antipsychotic Drugs",
+    "Sub_Subclass": "Typical antipsychotics"
+  },
+  {
+    "Subclass": "Antiretroviral Drugs",
+    "Sub_Subclass": "Entry inhibitors"
+  },
+  {
+    "Subclass": "Antiretroviral Drugs",
+    "Sub_Subclass": "Fusion inhibitors"
+  },
+  {
+    "Subclass": "Antiretroviral Drugs",
+    "Sub_Subclass": "Integrase inhibitors"
+  },
+  {
+    "Subclass": "Antiretroviral Drugs",
+    "Sub_Subclass": "NNRTIs"
+  },
+  {
+    "Subclass": "Antiretroviral Drugs",
+    "Sub_Subclass": "NRTIs"
+  },
+  {
+    "Subclass": "Antiretroviral Drugs",
+    "Sub_Subclass": "NtRTIs"
+  },
+  {
+    "Subclass": "Antiretroviral Drugs",
+    "Sub_Subclass": "Protease inhibitors"
+  },
+  {
+    "Subclass": "Antirheumatoid Drugs",
+    "Sub_Subclass": "Biological DMARDs"
+  },
+  {
+    "Subclass": "Antirheumatoid Drugs",
+    "Sub_Subclass": "Disease modifying antirheumatic drugs"
+  },
+  {
+    "Subclass": "Antitumor Antibiotics",
+    "Sub_Subclass": "Actinomycins"
+  },
+  {
+    "Subclass": "Antitumor Antibiotics",
+    "Sub_Subclass": "Anthracyclines"
+  },
+  {
+    "Subclass": "Antitumor Antibiotics",
+    "Sub_Subclass": "Bleomycins"
+  },
+  {
+    "Subclass": "Antitumor Antibiotics",
+    "Sub_Subclass": "Mitomycins"
+  },
+  {
+    "Subclass": "Azole Antifungals",
+    "Sub_Subclass": "Imidazoles"
+  },
+  {
+    "Subclass": "Azole Antifungals",
+    "Sub_Subclass": "Triazoles"
+  },
+  {
+    "Subclass": "Broad Spectrum Antiviral Drugs",
+    "Sub_Subclass": "Guanosine analogues"
+  },
+  {
+    "Subclass": "CNS Stimulants",
+    "Sub_Subclass": "Psychostimulants"
+  },
+  {
+    "Subclass": "CNS Stimulants",
+    "Sub_Subclass": "Wakefulness promoting agents"
+  },
+  {
+    "Subclass": "Cell Wall Synthesis Inhibitors",
+    "Sub_Subclass": "Amino acid analogues"
+  },
+  {
+    "Subclass": "Cell Wall Synthesis Inhibitors",
+    "Sub_Subclass": "Glycopeptides"
+  },
+  {
+    "Subclass": "Cell Wall Synthesis Inhibitors",
+    "Sub_Subclass": "Phosphonic acid derivatives"
+  },
+  {
+    "Subclass": "Cell Wall Synthesis Inhibitors",
+    "Sub_Subclass": "Polypeptide antibiotics"
+  },
+  {
+    "Subclass": "Cholinergic Drugs",
+    "Sub_Subclass": "Anticholinesterases reversible"
+  },
+  {
+    "Subclass": "Cholinergic Drugs",
+    "Sub_Subclass": "Direct acting cholinergic agonists"
+  },
+  {
+    "Subclass": "Cognition Enhancers",
+    "Sub_Subclass": "Anticholinesterases"
+  },
+  {
+    "Subclass": "Cognition Enhancers",
+    "Sub_Subclass": "NMDA antagonists"
+  },
+  {
+    "Subclass": "Cognition Enhancers",
+    "Sub_Subclass": "Nootropics"
+  },
+  {
+    "Subclass": "Corticosteroids",
+    "Sub_Subclass": "Glucocorticoids"
+  },
+  {
+    "Subclass": "Corticosteroids",
+    "Sub_Subclass": "Mineralocorticoids"
+  },
+  {
+    "Subclass": "Diuretics",
+    "Sub_Subclass": "Carbonic anhydrase inhibitors"
+  },
+  {
+    "Subclass": "Diuretics",
+    "Sub_Subclass": "Loop diuretics"
+  },
+  {
+    "Subclass": "Diuretics",
+    "Sub_Subclass": "Osmotic diuretics"
+  },
+  {
+    "Subclass": "Diuretics",
+    "Sub_Subclass": "Potassium sparing diuretics"
+  },
+  {
+    "Subclass": "Diuretics",
+    "Sub_Subclass": "Thiazide diuretics"
+  },
+  {
+    "Subclass": "Diuretics",
+    "Sub_Subclass": "Thiazide like diuretics"
+  },
+  {
+    "Subclass": "Drugs Affecting Bile and Gallbladder",
+    "Sub_Subclass": "Bile acids"
+  },
+  {
+    "Subclass": "Drugs Altering Anterior Pituitary Hormone Secretion",
+    "Sub_Subclass": "Growth hormone antagonists"
+  },
+  {
+    "Subclass": "Drugs Altering Anterior Pituitary Hormone Secretion",
+    "Sub_Subclass": "Prolactin inhibitors"
+  },
+  {
+    "Subclass": "Drugs Relieving Urinary Tract Discomfort",
+    "Sub_Subclass": "Urinary analgesics"
+  },
+  {
+    "Subclass": "Drugs for Acid Peptic Disorders",
+    "Sub_Subclass": "Antacids"
+  },
+  {
+    "Subclass": "Drugs for Acid Peptic Disorders",
+    "Sub_Subclass": "H2 receptor antagonists"
+  },
+  {
+    "Subclass": "Drugs for Acid Peptic Disorders",
+    "Sub_Subclass": "Prostaglandin analogues"
+  },
+  {
+    "Subclass": "Drugs for Acid Peptic Disorders",
+    "Sub_Subclass": "Proton pump inhibitors"
+  },
+  {
+    "Subclass": "Drugs for Acid Peptic Disorders",
+    "Sub_Subclass": "Ulcer protective agents"
+  },
+  {
+    "Subclass": "Drugs for Bronchial Asthma",
+    "Sub_Subclass": "Anticholinergics"
+  },
+  {
+    "Subclass": "Drugs for Bronchial Asthma",
+    "Sub_Subclass": "Bronchodilators β2 agonists"
+  },
+  {
+    "Subclass": "Drugs for Bronchial Asthma",
+    "Sub_Subclass": "Inhaled corticosteroids"
+  },
+  {
+    "Subclass": "Drugs for Bronchial Asthma",
+    "Sub_Subclass": "Leukotriene antagonists"
+  },
+  {
+    "Subclass": "Drugs for Bronchial Asthma",
+    "Sub_Subclass": "Leukotriene pathway inhibitors"
+  },
+  {
+    "Subclass": "Drugs for Bronchial Asthma",
+    "Sub_Subclass": "Mast cell stabilizers"
+  },
+  {
+    "Subclass": "Drugs for Bronchial Asthma",
+    "Sub_Subclass": "Methylxanthines"
+  },
+  {
+    "Subclass": "Drugs for Bronchial Asthma",
+    "Sub_Subclass": "Monoclonal antibodies"
+  },
+  {
+    "Subclass": "Drugs for Bronchial Asthma",
+    "Sub_Subclass": "Systemic corticosteroids"
+  },
+  {
+    "Subclass": "Drugs for Congestive Heart Failure",
+    "Sub_Subclass": "Calcium sensitizers"
+  },
+  {
+    "Subclass": "Drugs for Congestive Heart Failure",
+    "Sub_Subclass": "Cardiac glycosides"
+  },
+  {
+    "Subclass": "Drugs for Congestive Heart Failure",
+    "Sub_Subclass": "Inotropic agents"
+  },
+  {
+    "Subclass": "Drugs for Congestive Heart Failure",
+    "Sub_Subclass": "PDE inhibitors"
+  },
+  {
+    "Subclass": "Drugs for Cough",
+    "Sub_Subclass": "Cough suppressants"
+  },
+  {
+    "Subclass": "Drugs for Cough",
+    "Sub_Subclass": "Expectorants"
+  },
+  {
+    "Subclass": "Drugs for Cough",
+    "Sub_Subclass": "Mucolytics"
+  },
+  {
+    "Subclass": "Drugs for Cough",
+    "Sub_Subclass": "Peripheral antitussives"
+  },
+  {
+    "Subclass": "Drugs for Erectile Dysfunction",
+    "Sub_Subclass": "PDE-5 inhibitors"
+  },
+  {
+    "Subclass": "Drugs for Gout",
+    "Sub_Subclass": "Antigout drugs"
+  },
+  {
+    "Subclass": "Drugs for Gout",
+    "Sub_Subclass": "Uricosuric drugs"
+  },
+  {
+    "Subclass": "Drugs for Gout",
+    "Sub_Subclass": "Xanthine oxidase inhibitors"
+  },
+  {
+    "Subclass": "Drugs for Helicobacter pylori",
+    "Sub_Subclass": "H pylori eradication regimens"
+  },
+  {
+    "Subclass": "Drugs for Mania and Bipolar Disorder",
+    "Sub_Subclass": "Mood stabilizers"
+  },
+  {
+    "Subclass": "Drugs for Migraine",
+    "Sub_Subclass": "Ergot alkaloids"
+  },
+  {
+    "Subclass": "Drugs for Migraine",
+    "Sub_Subclass": "Prophylactic antimigraine drugs"
+  },
+  {
+    "Subclass": "Drugs for Migraine",
+    "Sub_Subclass": "Selective 5-HT1D agonists"
+  },
+  {
+    "Subclass": "Drugs for Renal Calculi",
+    "Sub_Subclass": "Calcium stone prevention"
+  },
+  {
+    "Subclass": "Drugs for Renal Calculi",
+    "Sub_Subclass": "Urinary alkalinizers"
+  },
+  {
+    "Subclass": "Drugs for Renal Calculi",
+    "Sub_Subclass": "Xanthine oxidase inhibitors"
+  },
+  {
+    "Subclass": "Echinocandins",
+    "Sub_Subclass": "β glucan synthesis inhibitors"
+  },
+  {
+    "Subclass": "Estrogens and Related Drugs",
+    "Sub_Subclass": "Natural estrogen mixtures"
+  },
+  {
+    "Subclass": "Estrogens and Related Drugs",
+    "Sub_Subclass": "Natural estrogens"
+  },
+  {
+    "Subclass": "Estrogens and Related Drugs",
+    "Sub_Subclass": "Synthetic estrogens"
+  },
+  {
+    "Subclass": "Fibrinolytic Drugs",
+    "Sub_Subclass": "Direct plasminogen activators"
+  },
+  {
+    "Subclass": "Fibrinolytic Drugs",
+    "Sub_Subclass": "Indirect plasminogen activators"
+  },
+  {
+    "Subclass": "Fibrinolytic Drugs",
+    "Sub_Subclass": "Tissue plasminogen activators"
+  },
+  {
+    "Subclass": "Ganglionic Stimulants",
+    "Sub_Subclass": "Nicotinic agonists"
+  },
+  {
+    "Subclass": "Ganglionic Stimulants",
+    "Sub_Subclass": "Smoking cessation agents"
+  },
+  {
+    "Subclass": "General Anaesthetics",
+    "Sub_Subclass": "Inhalational anaesthetics"
+  },
+  {
+    "Subclass": "General Anaesthetics",
+    "Sub_Subclass": "Intravenous general anaesthetics"
+  },
+  {
+    "Subclass": "General Anaesthetics",
+    "Sub_Subclass": "Intravenous sedative anaesthetics"
+  },
+  {
+    "Subclass": "General Anaesthetics",
+    "Sub_Subclass": "Volatile inhalational anaesthetics"
+  },
+  {
+    "Subclass": "H1 Antagonists",
+    "Sub_Subclass": "First generation sedating antihistamines"
+  },
+  {
+    "Subclass": "H1 Antagonists",
+    "Sub_Subclass": "Second generation nonsedating antihistamines"
+  },
+  {
+    "Subclass": "Hematinics",
+    "Sub_Subclass": "Folate preparations"
+  },
+  {
+    "Subclass": "Hematinics",
+    "Sub_Subclass": "Iron preparations"
+  },
+  {
+    "Subclass": "Hematinics",
+    "Sub_Subclass": "Parenteral iron preparations"
+  },
+  {
+    "Subclass": "Hematinics",
+    "Sub_Subclass": "Vitamin B12 preparations"
+  },
+  {
+    "Subclass": "Hemopoietic Growth Factors",
+    "Sub_Subclass": "Erythropoietins"
+  },
+  {
+    "Subclass": "Hemopoietic Growth Factors",
+    "Sub_Subclass": "G-CSF preparations"
+  },
+  {
+    "Subclass": "Hemostatic Drugs",
+    "Sub_Subclass": "Heparin antagonists"
+  },
+  {
+    "Subclass": "Hemostatic Drugs",
+    "Sub_Subclass": "Vitamin K preparations"
+  },
+  {
+    "Subclass": "Hepatic Encephalopathy Drugs",
+    "Sub_Subclass": "Ammonia lowering agents"
+  },
+  {
+    "Subclass": "Hepatic Encephalopathy Drugs",
+    "Sub_Subclass": "Nonabsorbable antibiotics"
+  },
+  {
+    "Subclass": "Hepatoprotective Drugs",
+    "Sub_Subclass": "Hepatoprotective agents"
+  },
+  {
+    "Subclass": "Histaminergic Agonists",
+    "Sub_Subclass": "H1 agonists"
+  },
+  {
+    "Subclass": "Hormonal Anticancer Drugs",
+    "Sub_Subclass": "Antiandrogens"
+  },
+  {
+    "Subclass": "Hormonal Anticancer Drugs",
+    "Sub_Subclass": "Aromatase inhibitors"
+  },
+  {
+    "Subclass": "Hormonal Anticancer Drugs",
+    "Sub_Subclass": "Corticosteroids"
+  },
+  {
+    "Subclass": "Hormonal Anticancer Drugs",
+    "Sub_Subclass": "GnRH analogues"
+  },
+  {
+    "Subclass": "Hormonal Anticancer Drugs",
+    "Sub_Subclass": "Selective estrogen receptor modulators"
+  },
+  {
+    "Subclass": "Hormonal Contraceptives and Fertility Drugs",
+    "Sub_Subclass": "Antiprogestins"
+  },
+  {
+    "Subclass": "Hormonal Contraceptives and Fertility Drugs",
+    "Sub_Subclass": "Ovulation inducing drugs"
+  },
+  {
+    "Subclass": "Hormones and Drugs Affecting Calcium Balance",
+    "Sub_Subclass": "Calcitonin preparations"
+  },
+  {
+    "Subclass": "Hormones and Drugs Affecting Calcium Balance",
+    "Sub_Subclass": "Calcium preparations"
+  },
+  {
+    "Subclass": "Hormones and Drugs Affecting Calcium Balance",
+    "Sub_Subclass": "Parathyroid hormone analogues"
+  },
+  {
+    "Subclass": "Hormones and Drugs Affecting Calcium Balance",
+    "Sub_Subclass": "Vitamin D analogues"
+  },
+  {
+    "Subclass": "Hypolipidemic Drugs",
+    "Sub_Subclass": "Bile acid sequestrants"
+  },
+  {
+    "Subclass": "Hypolipidemic Drugs",
+    "Sub_Subclass": "Cholesterol absorption inhibitors"
+  },
+  {
+    "Subclass": "Hypolipidemic Drugs",
+    "Sub_Subclass": "Fibrates"
+  },
+  {
+    "Subclass": "Hypolipidemic Drugs",
+    "Sub_Subclass": "HMG-CoA reductase inhibitors"
+  },
+  {
+    "Subclass": "Hypolipidemic Drugs",
+    "Sub_Subclass": "Nicotinic acid derivatives"
+  },
+  {
+    "Subclass": "Hypolipidemic Drugs",
+    "Sub_Subclass": "PCSK9 inhibitors"
+  },
+  {
+    "Subclass": "Immunomodulatory Antiviral Drugs",
+    "Sub_Subclass": "Interferons"
+  },
+  {
+    "Subclass": "Immunotherapy",
+    "Sub_Subclass": "Immune checkpoint inhibitors"
+  },
+  {
+    "Subclass": "Insulins",
+    "Sub_Subclass": "Intermediate acting insulins"
+  },
+  {
+    "Subclass": "Insulins",
+    "Sub_Subclass": "Long acting insulins"
+  },
+  {
+    "Subclass": "Insulins",
+    "Sub_Subclass": "Rapid acting insulins"
+  },
+  {
+    "Subclass": "Insulins",
+    "Sub_Subclass": "Short acting insulins"
+  },
+  {
+    "Subclass": "Insulins",
+    "Sub_Subclass": "Ultra long acting insulins"
+  },
+  {
+    "Subclass": "Laxatives",
+    "Sub_Subclass": "Bulk forming purgatives"
+  },
+  {
+    "Subclass": "Laxatives",
+    "Sub_Subclass": "Lubricant purgatives"
+  },
+  {
+    "Subclass": "Laxatives",
+    "Sub_Subclass": "Osmotic purgatives"
+  },
+  {
+    "Subclass": "Laxatives",
+    "Sub_Subclass": "Saline purgatives"
+  },
+  {
+    "Subclass": "Laxatives",
+    "Sub_Subclass": "Stimulant purgatives"
+  },
+  {
+    "Subclass": "Monoclonal Antibodies",
+    "Sub_Subclass": "Anti VEGF antibodies"
+  },
+  {
+    "Subclass": "Monoclonal Antibodies",
+    "Sub_Subclass": "CD20 targeted antibodies"
+  },
+  {
+    "Subclass": "Monoclonal Antibodies",
+    "Sub_Subclass": "EGFR targeted antibodies"
+  },
+  {
+    "Subclass": "Monoclonal Antibodies",
+    "Sub_Subclass": "HER2 targeted antibodies"
+  },
+  {
+    "Subclass": "NSAIDs",
+    "Sub_Subclass": "Acetic acid derivatives"
+  },
+  {
+    "Subclass": "NSAIDs",
+    "Sub_Subclass": "Analgesic-antipyretics with poor antiinflammatory action"
+  },
+  {
+    "Subclass": "NSAIDs",
+    "Sub_Subclass": "Fenamates"
+  },
+  {
+    "Subclass": "NSAIDs",
+    "Sub_Subclass": "Non-opioid centrally acting analgesics"
+  },
+  {
+    "Subclass": "NSAIDs",
+    "Sub_Subclass": "Oxicams"
+  },
+  {
+    "Subclass": "NSAIDs",
+    "Sub_Subclass": "Preferential COX-2 inhibitors"
+  },
+  {
+    "Subclass": "NSAIDs",
+    "Sub_Subclass": "Propionic acid derivatives"
+  },
+  {
+    "Subclass": "NSAIDs",
+    "Sub_Subclass": "Pyrazolone derivatives"
+  },
+  {
+    "Subclass": "NSAIDs",
+    "Sub_Subclass": "Salicylates"
+  },
+  {
+    "Subclass": "NSAIDs",
+    "Sub_Subclass": "Selective COX-2 inhibitors"
+  },
+  {
+    "Subclass": "Nucleic Acid Synthesis Inhibitors",
+    "Sub_Subclass": "Fluoroquinolones"
+  },
+  {
+    "Subclass": "Nucleic Acid Synthesis Inhibitors",
+    "Sub_Subclass": "Nitrofurans"
+  },
+  {
+    "Subclass": "Nucleic Acid Synthesis Inhibitors",
+    "Sub_Subclass": "Nitroimidazoles"
+  },
+  {
+    "Subclass": "Nucleic Acid Synthesis Inhibitors",
+    "Sub_Subclass": "Quinolones"
+  },
+  {
+    "Subclass": "Opioid Analgesics and Antagonists",
+    "Sub_Subclass": "Atypical opioid analgesics"
+  },
+  {
+    "Subclass": "Opioid Analgesics and Antagonists",
+    "Sub_Subclass": "Opioid antagonists"
+  },
+  {
+    "Subclass": "Opioid Analgesics and Antagonists",
+    "Sub_Subclass": "Strong opioid agonists"
+  },
+  {
+    "Subclass": "Opioid Analgesics and Antagonists",
+    "Sub_Subclass": "Weak opioid agonists"
+  },
+  {
+    "Subclass": "Oral Antidiabetic Drugs",
+    "Sub_Subclass": "Alpha glucosidase inhibitors"
+  },
+  {
+    "Subclass": "Oral Antidiabetic Drugs",
+    "Sub_Subclass": "Biguanides"
+  },
+  {
+    "Subclass": "Oral Antidiabetic Drugs",
+    "Sub_Subclass": "DPP-4 inhibitors"
+  },
+  {
+    "Subclass": "Oral Antidiabetic Drugs",
+    "Sub_Subclass": "Meglitinides"
+  },
+  {
+    "Subclass": "Oral Antidiabetic Drugs",
+    "Sub_Subclass": "SGLT2 inhibitors"
+  },
+  {
+    "Subclass": "Oral Antidiabetic Drugs",
+    "Sub_Subclass": "Sulfonylureas"
+  },
+  {
+    "Subclass": "Oral Antidiabetic Drugs",
+    "Sub_Subclass": "Thiazolidinediones"
+  },
+  {
+    "Subclass": "Other Parenteral Antidiabetics",
+    "Sub_Subclass": "GLP-1 analogues"
+  },
+  {
+    "Subclass": "Plant Products",
+    "Sub_Subclass": "Camptothecins"
+  },
+  {
+    "Subclass": "Plant Products",
+    "Sub_Subclass": "Epipodophyllotoxins"
+  },
+  {
+    "Subclass": "Plant Products",
+    "Sub_Subclass": "Taxanes"
+  },
+  {
+    "Subclass": "Plant Products",
+    "Sub_Subclass": "Vinca alkaloids"
+  },
+  {
+    "Subclass": "Platinum Compounds",
+    "Sub_Subclass": "Platinum coordination complexes"
+  },
+  {
+    "Subclass": "Preanaesthetic Medication Drugs",
+    "Sub_Subclass": "Anticholinergics"
+  },
+  {
+    "Subclass": "Preanaesthetic Medication Drugs",
+    "Sub_Subclass": "Antihistamines"
+  },
+  {
+    "Subclass": "Preanaesthetic Medication Drugs",
+    "Sub_Subclass": "Benzodiazepines"
+  },
+  {
+    "Subclass": "Progestins",
+    "Sub_Subclass": "Natural progestins"
+  },
+  {
+    "Subclass": "Progestins",
+    "Sub_Subclass": "Synthetic progestins"
+  },
+  {
+    "Subclass": "Prokinetic Drugs",
+    "Sub_Subclass": "Dual action prokinetics"
+  },
+  {
+    "Subclass": "Prokinetic Drugs",
+    "Sub_Subclass": "Serotonergic prokinetics"
+  },
+  {
+    "Subclass": "Prostaglandins",
+    "Sub_Subclass": "PGE1 analogues"
+  },
+  {
+    "Subclass": "Prostaglandins",
+    "Sub_Subclass": "PGE2 analogues"
+  },
+  {
+    "Subclass": "Prostaglandins",
+    "Sub_Subclass": "PGF2α analogues"
+  },
+  {
+    "Subclass": "Prostaglandins",
+    "Sub_Subclass": "PGI2 analogues"
+  },
+  {
+    "Subclass": "Protein Synthesis Inhibitors",
+    "Sub_Subclass": "Aminoglycosides"
+  },
+  {
+    "Subclass": "Protein Synthesis Inhibitors",
+    "Sub_Subclass": "Amphenicols"
+  },
+  {
+    "Subclass": "Protein Synthesis Inhibitors",
+    "Sub_Subclass": "Glycylcyclines"
+  },
+  {
+    "Subclass": "Protein Synthesis Inhibitors",
+    "Sub_Subclass": "Lincosamides"
+  },
+  {
+    "Subclass": "Protein Synthesis Inhibitors",
+    "Sub_Subclass": "Macrolides"
+  },
+  {
+    "Subclass": "Protein Synthesis Inhibitors",
+    "Sub_Subclass": "Oxazolidinones"
+  },
+  {
+    "Subclass": "Protein Synthesis Inhibitors",
+    "Sub_Subclass": "Streptogramins"
+  },
+  {
+    "Subclass": "Protein Synthesis Inhibitors",
+    "Sub_Subclass": "Tetracyclines"
+  },
+  {
+    "Subclass": "Sedative-Hypnotic Drugs",
+    "Sub_Subclass": "Barbiturates"
+  },
+  {
+    "Subclass": "Sedative-Hypnotic Drugs",
+    "Sub_Subclass": "Benzodiazepines"
+  },
+  {
+    "Subclass": "Sedative-Hypnotic Drugs",
+    "Sub_Subclass": "Nonbenzodiazepine hypnotics"
+  },
+  {
+    "Subclass": "Systemic Antifungal Drugs",
+    "Sub_Subclass": "Polyenes"
+  },
+  {
+    "Subclass": "Targeted Anticancer Drugs",
+    "Sub_Subclass": "EGFR inhibitors"
+  },
+  {
+    "Subclass": "Targeted Anticancer Drugs",
+    "Sub_Subclass": "Multikinase inhibitors"
+  },
+  {
+    "Subclass": "Targeted Anticancer Drugs",
+    "Sub_Subclass": "Tyrosine kinase inhibitors"
+  },
+  {
+    "Subclass": "Thyroid Hormone",
+    "Sub_Subclass": "T3 preparations"
+  },
+  {
+    "Subclass": "Thyroid Hormone",
+    "Sub_Subclass": "T4 preparations"
+  },
+  {
+    "Subclass": "Thyroid Inhibitors",
+    "Sub_Subclass": "Iodides"
+  },
+  {
+    "Subclass": "Thyroid Inhibitors",
+    "Sub_Subclass": "Radioiodine therapy"
+  },
+  {
+    "Subclass": "Thyroid Inhibitors",
+    "Sub_Subclass": "Thioamides"
+  },
+  {
+    "Subclass": "Topical Antifungal Drugs",
+    "Sub_Subclass": "Morpholine derivatives"
+  },
+  {
+    "Subclass": "Topical Antifungal Drugs",
+    "Sub_Subclass": "Polyenes"
+  },
+  {
+    "Subclass": "Topical Antifungal Drugs",
+    "Sub_Subclass": "Thiocarbamates"
+  },
+  {
+    "Subclass": "Topical Drugs for Glaucoma",
+    "Sub_Subclass": "Carbonic anhydrase inhibitors"
+  },
+  {
+    "Subclass": "Topical Drugs for Glaucoma",
+    "Sub_Subclass": "Miotics"
+  },
+  {
+    "Subclass": "Topical Drugs for Glaucoma",
+    "Sub_Subclass": "Prostaglandin analogues"
+  },
+  {
+    "Subclass": "Topical Drugs for Glaucoma",
+    "Sub_Subclass": "α2 agonists"
+  },
+  {
+    "Subclass": "Topical Drugs for Glaucoma",
+    "Sub_Subclass": "β blockers"
+  },
+  {
+    "Subclass": "Urinary Acidifiers",
+    "Sub_Subclass": "Systemic acidifiers"
+  },
+  {
+    "Subclass": "Urinary Alkalinizers",
+    "Sub_Subclass": "Carbonic anhydrase inhibitors"
+  },
+  {
+    "Subclass": "Urinary Alkalinizers",
+    "Sub_Subclass": "Systemic alkalinizers"
+  },
+  {
+    "Subclass": "Urinary Antiseptics",
+    "Sub_Subclass": "Urinary antiseptics"
+  },
+  {
+    "Subclass": "Uterine Relaxants",
+    "Sub_Subclass": "β2 agonists"
+  },
+  {
+    "Subclass": "Uterine Stimulants",
+    "Sub_Subclass": "Oxytocics"
+  },
+  {
+    "Subclass": "Uterine Stimulants",
+    "Sub_Subclass": "Prostaglandin uterotonics"
+  },
+  {
+    "Subclass": "α Adrenergic Blocking Drugs",
+    "Sub_Subclass": "Irreversible α blockers"
+  },
+  {
+    "Subclass": "α Adrenergic Blocking Drugs",
+    "Sub_Subclass": "Reversible α blockers"
+  },
+  {
+    "Subclass": "α Adrenergic Blocking Drugs",
+    "Sub_Subclass": "Selective α1 blockers"
+  },
+  {
+    "Subclass": "α Adrenergic Blocking Drugs",
+    "Sub_Subclass": "Uroselective α1A blockers"
+  },
+  {
+    "Subclass": "β Adrenergic Blocking Drugs",
+    "Sub_Subclass": "Cardioselective (β1)"
+  },
+  {
+    "Subclass": "β Adrenergic Blocking Drugs",
+    "Sub_Subclass": "Non-selective (β1 + β2)"
+  },
+  {
+    "Subclass": "β Adrenergic Blocking Drugs",
+    "Sub_Subclass": "With α blocking property"
+  },
+  {
+    "Subclass": "β Lactam Antibiotics",
+    "Sub_Subclass": "Carbapenems"
+  },
+  {
+    "Subclass": "β Lactam Antibiotics",
+    "Sub_Subclass": "Cephalosporins"
+  },
+  {
+    "Subclass": "β Lactam Antibiotics",
+    "Sub_Subclass": "Monobactams"
+  },
+  {
+    "Subclass": "β Lactam Antibiotics",
+    "Sub_Subclass": "Penicillin combinations"
+  },
+  {
+    "Subclass": "β Lactam Antibiotics",
+    "Sub_Subclass": "Penicillins"
+  }
+]

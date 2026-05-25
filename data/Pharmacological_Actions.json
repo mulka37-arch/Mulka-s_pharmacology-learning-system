@@ -1,0 +1,410 @@
+[
+  {
+    "Pharmacological_Group": "ADH antagonist"
+  },
+  {
+    "Pharmacological_Group": "Abortifacient"
+  },
+  {
+    "Pharmacological_Group": "Alpha blocker"
+  },
+  {
+    "Pharmacological_Group": "Aminoglycoside antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Amphenicol antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Anabolic steroid"
+  },
+  {
+    "Pharmacological_Group": "Analgesic"
+  },
+  {
+    "Pharmacological_Group": "Analgesic and antipyretic"
+  },
+  {
+    "Pharmacological_Group": "Androgen"
+  },
+  {
+    "Pharmacological_Group": "Antacid"
+  },
+  {
+    "Pharmacological_Group": "Anti H pylori drug"
+  },
+  {
+    "Pharmacological_Group": "Anti amoebic drug"
+  },
+  {
+    "Pharmacological_Group": "Antiallergic antiasthmatic agent"
+  },
+  {
+    "Pharmacological_Group": "Antianginal"
+  },
+  {
+    "Pharmacological_Group": "Antiarrhythmic"
+  },
+  {
+    "Pharmacological_Group": "Antiasthmatic antiinflammatory agent"
+  },
+  {
+    "Pharmacological_Group": "Antibacterial agent"
+  },
+  {
+    "Pharmacological_Group": "Anticholinesterase"
+  },
+  {
+    "Pharmacological_Group": "Anticoagulant"
+  },
+  {
+    "Pharmacological_Group": "Antidepressant"
+  },
+  {
+    "Pharmacological_Group": "Antidiabetic"
+  },
+  {
+    "Pharmacological_Group": "Antidiarrhoeal"
+  },
+  {
+    "Pharmacological_Group": "Antidiuretic hormone"
+  },
+  {
+    "Pharmacological_Group": "Antiemetic"
+  },
+  {
+    "Pharmacological_Group": "Antiepileptic"
+  },
+  {
+    "Pharmacological_Group": "Antifibrinolytic drug"
+  },
+  {
+    "Pharmacological_Group": "Antifungal drug"
+  },
+  {
+    "Pharmacological_Group": "Antiglaucoma drug"
+  },
+  {
+    "Pharmacological_Group": "Antigout drug"
+  },
+  {
+    "Pharmacological_Group": "Antihistamine"
+  },
+  {
+    "Pharmacological_Group": "Antihypertensive"
+  },
+  {
+    "Pharmacological_Group": "Antileishmanial drug"
+  },
+  {
+    "Pharmacological_Group": "Antileprotic antibacterial"
+  },
+  {
+    "Pharmacological_Group": "Antimalarial drug"
+  },
+  {
+    "Pharmacological_Group": "Antimigraine"
+  },
+  {
+    "Pharmacological_Group": "Antineoplastic agent"
+  },
+  {
+    "Pharmacological_Group": "Antiparkinsonian"
+  },
+  {
+    "Pharmacological_Group": "Antiplatelet drug"
+  },
+  {
+    "Pharmacological_Group": "Antiprotozoal drug"
+  },
+  {
+    "Pharmacological_Group": "Antipsychotic"
+  },
+  {
+    "Pharmacological_Group": "Antiretroviral drug"
+  },
+  {
+    "Pharmacological_Group": "Antithyroid drug"
+  },
+  {
+    "Pharmacological_Group": "Antitussive"
+  },
+  {
+    "Pharmacological_Group": "Antiulcer drug"
+  },
+  {
+    "Pharmacological_Group": "Antiurolithiatic"
+  },
+  {
+    "Pharmacological_Group": "Antiviral drug"
+  },
+  {
+    "Pharmacological_Group": "Anxiolytic"
+  },
+  {
+    "Pharmacological_Group": "Benzodiazepine sedative"
+  },
+  {
+    "Pharmacological_Group": "Beta blocker"
+  },
+  {
+    "Pharmacological_Group": "Biological DMARD"
+  },
+  {
+    "Pharmacological_Group": "Biological antiasthmatic agent"
+  },
+  {
+    "Pharmacological_Group": "Bone anabolic agent"
+  },
+  {
+    "Pharmacological_Group": "Bronchodilator"
+  },
+  {
+    "Pharmacological_Group": "CNS stimulant"
+  },
+  {
+    "Pharmacological_Group": "Calcium lowering hormone"
+  },
+  {
+    "Pharmacological_Group": "Calcium regulating hormone"
+  },
+  {
+    "Pharmacological_Group": "Calcium supplement"
+  },
+  {
+    "Pharmacological_Group": "Carbapenem antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Cardiotonic"
+  },
+  {
+    "Pharmacological_Group": "Cell wall inhibitor"
+  },
+  {
+    "Pharmacological_Group": "Cephalosporin antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Choleretic drug"
+  },
+  {
+    "Pharmacological_Group": "Cognition enhancer"
+  },
+  {
+    "Pharmacological_Group": "Combination antibacterial"
+  },
+  {
+    "Pharmacological_Group": "Corticosteroid"
+  },
+  {
+    "Pharmacological_Group": "DMARD"
+  },
+  {
+    "Pharmacological_Group": "Diuretic"
+  },
+  {
+    "Pharmacological_Group": "Dopamine agonist"
+  },
+  {
+    "Pharmacological_Group": "Erectile dysfunction drug"
+  },
+  {
+    "Pharmacological_Group": "Estrogen"
+  },
+  {
+    "Pharmacological_Group": "Expectorant"
+  },
+  {
+    "Pharmacological_Group": "Fertility drug"
+  },
+  {
+    "Pharmacological_Group": "Fibrinolytic drug"
+  },
+  {
+    "Pharmacological_Group": "Fluoroquinolone antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Ganglionic stimulant"
+  },
+  {
+    "Pharmacological_Group": "General anaesthetic"
+  },
+  {
+    "Pharmacological_Group": "Glycopeptide antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Glycylcycline antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Growth hormone antagonist"
+  },
+  {
+    "Pharmacological_Group": "Hematinic"
+  },
+  {
+    "Pharmacological_Group": "Hematopoietic growth factor"
+  },
+  {
+    "Pharmacological_Group": "Hemostatic drug"
+  },
+  {
+    "Pharmacological_Group": "Hepatic encephalopathy drug"
+  },
+  {
+    "Pharmacological_Group": "Hepatoprotective drug"
+  },
+  {
+    "Pharmacological_Group": "Histaminergic agent"
+  },
+  {
+    "Pharmacological_Group": "Hormonal antineoplastic agent"
+  },
+  {
+    "Pharmacological_Group": "Hypolipidemic drug"
+  },
+  {
+    "Pharmacological_Group": "Immunotherapeutic anticancer agent"
+  },
+  {
+    "Pharmacological_Group": "Laxative"
+  },
+  {
+    "Pharmacological_Group": "Lincosamide antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Loop diuretic"
+  },
+  {
+    "Pharmacological_Group": "Macrolide antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Monobactam antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Mood stabilizer"
+  },
+  {
+    "Pharmacological_Group": "Mucolytic"
+  },
+  {
+    "Pharmacological_Group": "Muscarinic antagonist"
+  },
+  {
+    "Pharmacological_Group": "NK1 antagonist"
+  },
+  {
+    "Pharmacological_Group": "NSAID"
+  },
+  {
+    "Pharmacological_Group": "Nitrofuran antimicrobial"
+  },
+  {
+    "Pharmacological_Group": "Nitroimidazole antimicrobial"
+  },
+  {
+    "Pharmacological_Group": "Nootropic"
+  },
+  {
+    "Pharmacological_Group": "Opioid analgesic"
+  },
+  {
+    "Pharmacological_Group": "Opioid antagonist"
+  },
+  {
+    "Pharmacological_Group": "Osmotic diuretic"
+  },
+  {
+    "Pharmacological_Group": "Oxazolidinone antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Parasympathomimetic"
+  },
+  {
+    "Pharmacological_Group": "Penicillin antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Pituitary hormone"
+  },
+  {
+    "Pharmacological_Group": "Pituitary inhibitory hormone"
+  },
+  {
+    "Pharmacological_Group": "Polypeptide antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Preanaesthetic medication"
+  },
+  {
+    "Pharmacological_Group": "Progestin"
+  },
+  {
+    "Pharmacological_Group": "Prokinetic"
+  },
+  {
+    "Pharmacological_Group": "Pteridine derivative"
+  },
+  {
+    "Pharmacological_Group": "Pyrazine derivative"
+  },
+  {
+    "Pharmacological_Group": "Quinolone antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Rehydration therapy"
+  },
+  {
+    "Pharmacological_Group": "Sedative hypnotic"
+  },
+  {
+    "Pharmacological_Group": "Steroid derivative"
+  },
+  {
+    "Pharmacological_Group": "Streptogramin antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Sulfonamide antibacterial"
+  },
+  {
+    "Pharmacological_Group": "Sympathomimetic"
+  },
+  {
+    "Pharmacological_Group": "Targeted anticancer agent"
+  },
+  {
+    "Pharmacological_Group": "Tetracycline antibiotic"
+  },
+  {
+    "Pharmacological_Group": "Thiazide diuretic"
+  },
+  {
+    "Pharmacological_Group": "Thiazide like diuretic"
+  },
+  {
+    "Pharmacological_Group": "Thyroid hormone"
+  },
+  {
+    "Pharmacological_Group": "Tocolytic"
+  },
+  {
+    "Pharmacological_Group": "Urinary acidifier"
+  },
+  {
+    "Pharmacological_Group": "Urinary alkalinizer"
+  },
+  {
+    "Pharmacological_Group": "Urinary analgesic"
+  },
+  {
+    "Pharmacological_Group": "Urinary antiseptic"
+  },
+  {
+    "Pharmacological_Group": "Uterotonic"
+  },
+  {
+    "Pharmacological_Group": "Uterotonic and antiulcer agent"
+  },
+  {
+    "Pharmacological_Group": "Vaptan"
+  },
+  {
+    "Pharmacological_Group": "Vasodilator"
+  }
+]

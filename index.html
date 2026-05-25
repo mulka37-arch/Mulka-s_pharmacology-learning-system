@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Pharmacology Learning System
+    </title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <header class="app-header">
+
+        <h1>
+            🧬 Pharmacology Learning System
+        </h1>
+
+        <p class="subtitle">
+            Intelligent Pharmacology Database
+        </p>
+
+    </header>
+
+    <section class="dashboard-grid">
+
+        <div class="filter-card">
+
+            <h3>System</h3>
+
+            <select id="systemFilter">
+
+                <option value="">
+                    All Systems
+                </option>
+
+            </select>
+
+        </div>
+
+        <div class="filter-card">
+
+            <h3>Therapeutic Class</h3>
+
+            <select id="subclassFilter">
+
+                <option value="">
+                    All Classes
+                </option>
+
+            </select>
+
+        </div>
+
+        <div class="filter-card">
+
+            <h3>Mechanism</h3>
+
+            <select id="mechanismFilter">
+
+                <option value="">
+                    All Mechanisms
+                </option>
+
+            </select>
+
+        </div>
+
+        <div class="filter-card">
+
+            <h3>Action</h3>
+
+            <select id="actionFilter">
+
+                <option value="">
+                    All Actions
+                </option>
+
+            </select>
+
+        </div>
+
+    </section>
+
+    <section class="advanced-learning-panel">
+
+        <div class="knowledge-panel"
+             id="knowledgePanel">
+
+            <h2>
+                Drug Knowledge
+            </h2>
+
+            <p>
+                Click a drug row to explore.
+            </p>
+
+        </div>
+
+        <div class="related-drugs-panel">
+
+            <h2>
+                Related Drugs
+            </h2>
+
+            <div id="relatedDrugs"></div>
+
+        </div>
+
+        <div class="knowledge-graph-panel">
+
+            <h2>
+                Knowledge Graph
+            </h2>
+
+            <div id="knowledgeGraph"></div>
+
+        </div>
+
+    </section>
+
+    <section class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th onclick="sortTable(0)">
+                        Drug ↕
+                    </th>
+
+                    <th onclick="sortTable(1)">
+                        System ↕
+                    </th>
+
+                    <th onclick="sortTable(2)">
+                        Class ↕
+                    </th>
+
+                    <th onclick="sortTable(3)">
+                        Subclass ↕
+                    </th>
+
+                    <th onclick="sortTable(4)">
+                        Mechanism ↕
+                    </th>
+
+                    <th onclick="sortTable(5)">
+                        Action ↕
+                    </th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="drugTableBody"></tbody>
+
+        </table>
+
+    </section>
+
+    <script src="js/database.js"></script>
+
+    <script src="js/filterStateManager.js"></script>
+
+    <script src="js/filterEngine.js"></script>
+
+    <script src="js/multiSelectEngine.js"></script>
+
+    <script src="js/speechSynthesisEngine.js"></script>
+
+    <script src="js/relatedDrugEngine.js"></script>
+
+    <script src="js/knowledgePanel.js"></script>
+
+    <script src="js/knowledgeGraphVisualizer.js"></script>
+
+    <script src="js/app.js"></script>
+
+    <script>
+
+        if ('serviceWorker' in navigator) {
+
+            navigator.serviceWorker
+                .register('./service-worker.js')
+
+                .then(() => {
+
+                    console.log(
+                        'Service Worker Registered'
+                    );
+
+                });
+
+        }
+
+    </script>
+
+</body>
+
+</html>
