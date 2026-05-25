@@ -748,3 +748,282 @@ thead th:first-child {
     }
 
 }
+/* =========================================================
+   EDUCATIONAL LEARNING APP UX TRANSPLANT
+   (FROM GERMAN LEARNING APP)
+========================================================= */
+
+body {
+
+    font-family:
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+
+    letter-spacing: 0.2px;
+
+    line-height: 1.5;
+
+    -webkit-font-smoothing: antialiased;
+}
+
+/* HEADER */
+
+.app-header {
+
+    border-radius: 0 0 26px 26px;
+
+    padding: 30px 24px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.12);
+}
+
+.app-header h1 {
+
+    font-size: 42px;
+
+    font-weight: 800;
+
+    line-height: 1.2;
+}
+
+/* FILTER PANELS */
+
+.filter-card {
+
+    border-radius: 22px;
+
+    transition: 0.25s ease;
+
+    box-shadow:
+        0 6px 18px rgba(0,0,0,0.06);
+}
+
+.filter-card:hover {
+
+    transform: translateY(-2px);
+}
+
+/* SELECTS */
+
+select,
+input {
+
+    border-radius: 16px;
+
+    min-height: 52px;
+
+    font-size: 16px;
+
+    transition: 0.2s ease;
+}
+
+select:focus,
+input:focus {
+
+    transform: scale(1.01);
+}
+
+/* TABLE */
+
+.table-container {
+
+    border-radius: 22px;
+
+    overflow-x: auto;
+
+    -webkit-overflow-scrolling: touch;
+
+    box-shadow:
+        0 6px 20px rgba(0,0,0,0.08);
+}
+
+table {
+
+    border-collapse: separate;
+
+    border-spacing: 0;
+}
+
+/* HEADERS */
+
+th {
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.3px;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 5;
+}
+
+/* ROWS */
+
+td {
+
+    font-size: 15px;
+
+    line-height: 1.5;
+}
+
+tbody tr {
+
+    transition: 0.2s ease;
+}
+
+tbody tr:hover {
+
+    background: #eef6ff;
+
+    transform: scale(1.002);
+}
+
+/* KNOWLEDGE PANELS */
+
+.knowledge-panel,
+.related-drugs-panel,
+.knowledge-graph-panel {
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 8px 24px rgba(0,0,0,0.08);
+
+    transition: 0.25s ease;
+}
+
+.knowledge-panel:hover,
+.related-drugs-panel:hover,
+.knowledge-graph-panel:hover {
+
+    transform: translateY(-2px);
+}
+
+/* BUTTONS */
+
+button {
+
+    border-radius: 16px;
+
+    min-height: 50px;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    transition: 0.2s ease;
+}
+
+button:hover {
+
+    transform: translateY(-1px);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    body {
+
+        padding: 10px;
+    }
+
+    /* HEADER */
+
+    .app-header {
+
+        padding: 22px 16px;
+
+        border-radius: 0 0 20px 20px;
+    }
+
+    .app-header h1 {
+
+        font-size: 30px;
+
+        line-height: 1.3;
+    }
+
+    /* FILTER GRID */
+
+    .dashboard-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+    }
+
+    .filter-card {
+
+        padding: 18px;
+    }
+
+    /* SELECTS */
+
+    select,
+    input {
+
+        min-height: 54px;
+
+        font-size: 16px;
+    }
+
+    /* PANELS */
+
+    .advanced-learning-panel {
+
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+    }
+
+    /* TABLE */
+
+    .table-container {
+
+        border-radius: 18px;
+    }
+
+    table {
+
+        min-width: 850px;
+    }
+
+    th,
+    td {
+
+        padding: 14px 12px;
+
+        font-size: 14px;
+
+        white-space: nowrap;
+    }
+
+    /* BUTTONS */
+
+    button {
+
+        min-height: 52px;
+
+        font-size: 15px;
+    }
+
+    /* KNOWLEDGE GRAPH */
+
+    .graph-node {
+
+        min-height: 64px;
+
+        font-size: 15px;
+
+        border-radius: 18px;
+    }
+
+}
